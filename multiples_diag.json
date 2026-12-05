@@ -32,8 +32,8 @@
     "MSFT M 1035 E 34.8 En 32.2 pe 29.8",
     "JPM M 387 E 32.1 En 30.6 pe 12.0",
     "BAC M 303 E 28.1 En 25.1 pe 10.8",
-    "GOOGL M 759 E 27.9 En 28.7 pe 27.2",
     "GOOG M 757 E 27.9 En 28.7 pe 27.1",
+    "GOOGL M 759 E 27.9 En 28.7 pe 27.2",
     "BRK-B M 453 E 26.8 En undefined pe 16.9",
     "WFC M 231 E 22.1 En 20.6 pe 10.5",
     "GE M 92 E -20.9 En 0.4 pe -4.4",
@@ -46,8 +46,8 @@
     "AAPL M 938 E 56.3 En 50.2 pe 16.6",
     "MSFT M 1035 E 34.8 En 32.2 pe 29.8",
     "JPM M 387 E 32.1 En 30.6 pe 12.0",
-    "GOOGL M 759 E 27.9 En 28.7 pe 27.2",
     "GOOG M 757 E 27.9 En 28.7 pe 27.1",
+    "GOOGL M 759 E 27.9 En 28.7 pe 27.2",
     "BAC M 303 E 28.1 En 25.1 pe 10.8",
     "META M 552 E 19.2 En 21.7 pe 28.7",
     "WFC M 231 E 22.1 En 20.6 pe 10.5",
@@ -75,8 +75,8 @@
     "BRK-B M 593 E 104.0 En undefined pe 5.7",
     "AAPL M 2362 E 75.3 En 75.2 pe 31.4",
     "MSFT M 2114 E 55.9 En 52.5 pe 37.8",
-    "GOOGL M 1709 E 51.2 En 42.9 pe 33.4",
     "GOOG M 1756 E 51.2 En 42.9 pe 34.3",
+    "GOOGL M 1709 E 51.2 En 42.9 pe 33.4",
     "JPM M 496 E 40.0 En 40.4 pe 12.4",
     "META M 1021 E 33.6 En 32.3 pe 30.4",
     "AMZN M 1803 E 27.0 En 22.7 pe 66.8",
@@ -88,8 +88,8 @@
    "En": [
     "AAPL M 2362 E 75.3 En 75.2 pe 31.4",
     "MSFT M 2114 E 55.9 En 52.5 pe 37.8",
-    "GOOGL M 1709 E 51.2 En 42.9 pe 33.4",
     "GOOG M 1756 E 51.2 En 42.9 pe 34.3",
+    "GOOGL M 1709 E 51.2 En 42.9 pe 33.4",
     "JPM M 496 E 40.0 En 40.4 pe 12.4",
     "META M 1021 E 33.6 En 32.3 pe 30.4",
     "AMZN M 1803 E 27.0 En 22.7 pe 66.8",
@@ -118,8 +118,8 @@
    "E": [
     "AAPL M 3254 E 99.3 En 98.7 pe 32.8",
     "MSFT M 3335 E 86.2 En 85.4 pe 38.7",
-    "GOOGL M 2280 E 81.6 En 81.2 pe 27.9",
     "GOOG M 2296 E 81.6 En 81.2 pe 28.1",
+    "GOOGL M 2280 E 81.6 En 81.2 pe 27.9",
     "BRK-B M 864 E 73.4 En undefined pe 11.8",
     "JPM M 611 E 50.1 En 52.2 pe 12.2",
     "META M 1324 E 45.7 En 44.5 pe 29.0",
@@ -132,8 +132,8 @@
    "En": [
     "AAPL M 3254 E 99.3 En 98.7 pe 32.8",
     "MSFT M 3335 E 86.2 En 85.4 pe 38.7",
-    "GOOGL M 2280 E 81.6 En 81.2 pe 27.9",
     "GOOG M 2296 E 81.6 En 81.2 pe 28.1",
+    "GOOGL M 2280 E 81.6 En 81.2 pe 27.9",
     "JPM M 611 E 50.1 En 52.2 pe 12.2",
     "NVDA M 3064 E 42.4 En 45.3 pe 72.2",
     "META M 1324 E 45.7 En 44.5 pe 29.0",
@@ -160,8 +160,8 @@
     "WMT M 783 E 18.9 En 20.3 pe 41.4"
    ],
    "E": [
-    "GOOGL M 2194 E 110.1 En 101.5 pe 19.9",
     "GOOG M 2191 E 110.1 En 101.5 pe 19.9",
+    "GOOGL M 2194 E 110.1 En 101.5 pe 19.9",
     "MSFT M 3701 E 96.6 En 98.3 pe 38.3",
     "AAPL M 3020 E 96.4 En 106.1 pe 31.3",
     "BRK-B M 1032 E 80.9 En undefined pe 12.8",
@@ -175,8 +175,8 @@
    ],
    "En": [
     "AAPL M 3020 E 96.4 En 106.1 pe 31.3",
-    "GOOGL M 2194 E 110.1 En 101.5 pe 19.9",
     "GOOG M 2191 E 110.1 En 101.5 pe 19.9",
+    "GOOGL M 2194 E 110.1 En 101.5 pe 19.9",
     "MSFT M 3701 E 96.6 En 98.3 pe 38.3",
     "NVDA M 3897 E 76.8 En 77.7 pe 50.7",
     "AMZN M 2405 E 66.1 En 62.2 pe 36.4",
@@ -190,73 +190,71 @@
   }
  },
  "yahoo": {
-  "A": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "AEP": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "AEE": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "AMAT": "continuas 0, total 5 (2025-10-31 a 2026-10-31)",
-  "AVGO": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "C": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "CAH": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "BXP": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "CASY": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "CEG": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "CIEN": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "CMS": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "CLX": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "CNP": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "COO": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "CPRT": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "D": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "DE": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "DELL": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "DLR": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "DOW": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "DUK": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "ED": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "DTE": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "EIX": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "ES": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "ESS": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "EVRG": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "ETR": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "EXC": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "FCX": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "FDX": "continuas 0, total 5 (2025-11-30 a 2026-09-30)",
-  "FDXF": "continuas 0, total 3 (2025-09-30 a 2026-09-30)",
-  "FERG": "continuas 0, total 5 (2025-10-31 a 2026-09-30)",
-  "FE": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "FRT": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "GD": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "HAL": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "HPE": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "HPQ": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "KEYS": "continuas 0, total 5 (2025-10-31 a 2026-10-31)",
-  "KR": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "KIM": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "LNT": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "LULU": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "MAA": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "NDSN": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "NEE": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "NVDA": "continuas 0, total 5 (2025-10-31 a 2026-10-31)",
-  "NTRS": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "PCG": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "PEG": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "P": "continuas 0, total 5 (2025-10-31 a 2026-10-31)",
-  "PPL": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "PLD": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "REG": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "ROST": "continuas 0, total 5 (2025-10-31 a 2026-10-31)",
-  "SKYD": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "SNPS": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "SRE": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "SO": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "URI": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "VEEV": "continuas 0, total 5 (2025-07-31 a 2026-07-31)",
-  "VMRK": "continuas 0, total 5 (2025-09-30 a 2026-09-30)",
-  "VYLR": "continuas 0, total 4 (2025-03-31 a 2026-09-30)",
-  "WMB": "continuas 0, total 5 (2025-06-30 a 2026-09-30)",
-  "WEC": "continuas 0, total 5 (2025-09-30 a 2026-09-30)"
+  "A": "continuas 0, total 0",
+  "AEE": "continuas 0, total 0",
+  "AEP": "continuas 0, total 0",
+  "AMAT": "continuas 0, total 0",
+  "AVGO": "continuas 0, total 0",
+  "CAH": "continuas 0, total 0",
+  "BXP": "continuas 0, total 0",
+  "C": "continuas 0, total 0",
+  "CASY": "continuas 0, total 0",
+  "CEG": "continuas 0, total 0",
+  "CIEN": "continuas 0, total 0",
+  "CMS": "continuas 0, total 0",
+  "CLX": "continuas 0, total 0",
+  "CNP": "continuas 0, total 0",
+  "COO": "continuas 0, total 0",
+  "CPRT": "continuas 0, total 0",
+  "D": "continuas 0, total 0",
+  "DE": "continuas 0, total 0",
+  "DELL": "continuas 0, total 0",
+  "DLR": "continuas 0, total 0",
+  "DOW": "continuas 0, total 0",
+  "DUK": "continuas 0, total 0",
+  "DTE": "continuas 0, total 0",
+  "ED": "continuas 0, total 0",
+  "EIX": "continuas 0, total 0",
+  "ES": "continuas 0, total 0",
+  "ESS": "continuas 0, total 0",
+  "ETR": "continuas 0, total 0",
+  "EVRG": "continuas 0, total 0",
+  "EXC": "continuas 0, total 0",
+  "FCX": "continuas 0, total 0",
+  "FDX": "continuas 0, total 0",
+  "FDXF": "continuas 0, total 0",
+  "FERG": "continuas 0, total 0",
+  "FE": "continuas 0, total 0",
+  "FRT": "continuas 0, total 0",
+  "GD": "continuas 0, total 0",
+  "HAL": "continuas 0, total 0",
+  "HPE": "continuas 0, total 0",
+  "KEYS": "continuas 0, total 0",
+  "KIM": "continuas 0, total 0",
+  "KR": "continuas 0, total 0",
+  "LNT": "continuas 0, total 0",
+  "LULU": "continuas 0, total 0",
+  "MAA": "continuas 0, total 0",
+  "NDSN": "continuas 0, total 0",
+  "NEE": "continuas 0, total 0",
+  "NTRS": "continuas 0, total 0",
+  "NVDA": "continuas 0, total 0",
+  "P": "continuas 0, total 0",
+  "PCG": "continuas 0, total 0",
+  "PEG": "continuas 0, total 0",
+  "PPL": "continuas 0, total 0",
+  "PLD": "continuas 0, total 0",
+  "REG": "continuas 0, total 0",
+  "ROST": "continuas 0, total 0",
+  "SKYD": "continuas 0, total 0",
+  "SNPS": "continuas 0, total 0",
+  "SO": "continuas 0, total 0",
+  "SRE": "continuas 0, total 0",
+  "URI": "continuas 0, total 0",
+  "VMRK": "continuas 0, total 0",
+  "VYLR": "continuas 0, total 0",
+  "WEC": "continuas 0, total 0",
+  "WMB": "continuas 0, total 0"
  },
  "cajaDeuda": {
   "ADP": {
@@ -713,38 +711,6 @@
     "IntangibleAssetsNetExcludingGoodwill": "2026-09-30"
    }
   },
-  "DTE": {
-   "falta": "inversión",
-   "etiquetas": {
-    "NetCashProvidedByUsedInOperatingActivities": "2026-03-31",
-    "AllocatedShareBasedCompensationExpense": "2014-06-30",
-    "DepreciationDepletionAndAmortization": "2026-03-31",
-    "Depreciation": "2025-12-31",
-    "AmortizationOfIntangibleAssets": "2025-12-31",
-    "CashAndCashEquivalentsAtCarryingValue": "2026-03-31",
-    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-03-31",
-    "LongTermDebtNoncurrent": "2019-09-30",
-    "LongTermDebtAndCapitalLeaseObligations": "2026-03-31",
-    "LongTermDebt": "2025-12-31",
-    "DebtCurrent": "2015-12-31",
-    "LongTermDebtCurrent": "2010-12-31",
-    "LongTermDebtAndCapitalLeaseObligationsCurrent": "2026-03-31",
-    "ShortTermBorrowings": "2026-03-31",
-    "CommercialPaper": "2013-06-30",
-    "OtherShortTermBorrowings": "2013-06-30",
-    "OtherLongTermDebtNoncurrent": "2026-03-31",
-    "LongTermDebtFairValue": "2011-12-31",
-    "DebtInstrumentFairValue": "2012-03-31",
-    "MinorityInterest": "2026-03-31",
-    "StockholdersEquity": "2026-03-31",
-    "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": "2026-03-31",
-    "AssetsCurrent": "2026-03-31",
-    "LiabilitiesCurrent": "2026-03-31",
-    "PropertyPlantAndEquipmentNet": "2026-03-31",
-    "Goodwill": "2026-03-31",
-    "IntangibleAssetsNetExcludingGoodwill": "2026-03-31"
-   }
-  },
   "DXCM": {
    "falta": "deuda",
    "etiquetas": {
@@ -851,94 +817,6 @@
     "LiabilitiesCurrent": "2026-09-30",
     "PropertyPlantAndEquipmentNet": "2025-09-30",
     "Goodwill": "2025-12-31"
-   }
-  },
-  "FCX": {
-   "falta": "inversión",
-   "etiquetas": {
-    "NetCashProvidedByUsedInOperatingActivities": "2026-09-30",
-    "PaymentsToAcquireProductiveAssets": "2026-03-31",
-    "ShareBasedCompensation": "2026-09-30",
-    "AllocatedShareBasedCompensationExpense": "2015-12-31",
-    "DepreciationDepletionAndAmortization": "2026-09-30",
-    "CashAndCashEquivalentsAtCarryingValue": "2026-09-30",
-    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-09-30",
-    "LongTermDebtNoncurrent": "2026-09-30",
-    "LongTermDebtAndCapitalLeaseObligations": "2020-09-30",
-    "LongTermDebt": "2026-09-30",
-    "DebtCurrent": "2018-06-30",
-    "LongTermDebtCurrent": "2026-09-30",
-    "LongTermDebtAndCapitalLeaseObligationsCurrent": "2020-09-30",
-    "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": "2020-09-30",
-    "PaymentsToAcquireOtherProductiveAssets": "2016-09-30",
-    "PaymentsToAcquireOilAndGasProperty": "2016-12-31",
-    "SeniorLongTermNotes": "2009-09-30",
-    "DebtInstrumentCarryingAmount": "2016-09-30",
-    "MinorityInterest": "2026-09-30",
-    "PreferredStockValue": "2009-03-31",
-    "StockholdersEquity": "2026-09-30",
-    "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": "2026-09-30",
-    "AssetsCurrent": "2026-09-30",
-    "LiabilitiesCurrent": "2026-09-30",
-    "PropertyPlantAndEquipmentNet": "2026-09-30",
-    "Goodwill": "2014-12-31",
-    "IntangibleAssetsNetExcludingGoodwill": "2025-12-31"
-   }
-  },
-  "FERG": {
-   "falta": "flujos",
-   "etiquetas": {
-    "NetCashProvidedByUsedInOperatingActivities": "2026-09-30",
-    "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": "2025-12-31",
-    "PaymentsToAcquirePropertyPlantAndEquipment": "2025-04-30",
-    "PaymentsToAcquireProductiveAssets": "2026-09-30",
-    "ShareBasedCompensation": "2026-09-30",
-    "AllocatedShareBasedCompensationExpense": "2026-09-30",
-    "DepreciationDepletionAndAmortization": "2026-09-30",
-    "DepreciationAndAmortization": "2026-09-30",
-    "Depreciation": "2025-12-31",
-    "AmortizationOfIntangibleAssets": "2025-12-31",
-    "CashAndCashEquivalentsAtCarryingValue": "2026-09-30",
-    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-09-30",
-    "LongTermDebtNoncurrent": "2026-09-30",
-    "LongTermDebt": "2025-12-31",
-    "DebtCurrent": "2026-09-30",
-    "LongTermDebtCurrent": "2026-09-30",
-    "DebtInstrumentCarryingAmount": "2026-09-30",
-    "StockholdersEquity": "2026-09-30",
-    "AssetsCurrent": "2026-09-30",
-    "LiabilitiesCurrent": "2026-09-30",
-    "PropertyPlantAndEquipmentNet": "2026-09-30",
-    "Goodwill": "2026-09-30",
-    "IntangibleAssetsNetExcludingGoodwill": "2026-09-30"
-   }
-  },
-  "GD": {
-   "falta": "inversión, EBIT",
-   "etiquetas": {
-    "NetCashProvidedByUsedInOperatingActivities": "2026-04-05",
-    "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": "2026-10-04",
-    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-10-04",
-    "PaymentsToAcquireProductiveAssets": "2012-12-31",
-    "ShareBasedCompensation": "2026-10-04",
-    "AllocatedShareBasedCompensationExpense": "2025-12-31",
-    "DepreciationAndAmortization": "2026-10-04",
-    "Depreciation": "2026-10-04",
-    "AmortizationOfIntangibleAssets": "2026-10-04",
-    "CashAndCashEquivalentsAtCarryingValue": "2026-10-04",
-    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-04-05",
-    "LongTermDebtNoncurrent": "2026-10-04",
-    "LongTermDebt": "2025-12-31",
-    "DebtCurrent": "2026-10-04",
-    "CommercialPaper": "2021-04-04",
-    "DebtLongtermAndShorttermCombinedAmount": "2026-10-04",
-    "DebtInstrumentCarryingAmount": "2017-12-31",
-    "StockholdersEquity": "2026-10-04",
-    "AssetsCurrent": "2026-10-04",
-    "LiabilitiesCurrent": "2026-10-04",
-    "PropertyPlantAndEquipmentNet": "2026-10-04",
-    "Goodwill": "2026-10-04",
-    "IntangibleAssetsNetExcludingGoodwill": "2010-04-04"
    }
   },
   "GEHC": {
@@ -1263,31 +1141,6 @@
     "IntangibleAssetsNetExcludingGoodwill": "2026-09-30"
    }
   },
-  "NEE": {
-   "falta": "inversión",
-   "etiquetas": {
-    "NetCashProvidedByUsedInOperatingActivities": "2026-03-31",
-    "AllocatedShareBasedCompensationExpense": "2025-12-31",
-    "DepreciationAndAmortization": "2026-03-31",
-    "AmortizationOfIntangibleAssets": "2025-12-31",
-    "CashAndCashEquivalentsAtCarryingValue": "2026-03-31",
-    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-03-31",
-    "LongTermDebtNoncurrent": "2026-03-31",
-    "DebtCurrent": "2019-12-31",
-    "LongTermDebtCurrent": "2026-03-31",
-    "ShortTermBorrowings": "2019-12-31",
-    "CommercialPaper": "2026-03-31",
-    "OtherShortTermBorrowings": "2026-03-31",
-    "NotesPayableCurrent": "2017-12-31",
-    "MinorityInterest": "2026-03-31",
-    "StockholdersEquity": "2026-03-31",
-    "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": "2026-03-31",
-    "AssetsCurrent": "2026-03-31",
-    "LiabilitiesCurrent": "2026-03-31",
-    "PropertyPlantAndEquipmentNet": "2026-03-31",
-    "Goodwill": "2026-03-31"
-   }
-  },
   "NVR": {
    "falta": "EBIT",
    "etiquetas": {
@@ -1461,28 +1314,6 @@
     "PropertyPlantAndEquipmentNet": "2026-09-30",
     "Goodwill": "2026-09-30",
     "IntangibleAssetsNetExcludingGoodwill": "2026-09-30"
-   }
-  },
-  "REG": {
-   "falta": "inversión",
-   "etiquetas": {
-    "NetCashProvidedByUsedInOperatingActivities": "2026-03-31",
-    "ShareBasedCompensation": "2026-03-31",
-    "DepreciationDepletionAndAmortization": "2026-03-31",
-    "DepreciationAndAmortization": "2026-03-31",
-    "AmortizationOfIntangibleAssets": "2025-12-31",
-    "CashAndCashEquivalentsAtCarryingValue": "2017-03-31",
-    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-03-31",
-    "LongTermDebt": "2026-03-31",
-    "UnsecuredDebt": "2026-03-31",
-    "SecuredDebt": "2011-12-31",
-    "NotesPayable": "2026-03-31",
-    "MinorityInterest": "2026-03-31",
-    "PreferredStockValue": "2026-03-31",
-    "StockholdersEquity": "2026-03-31",
-    "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": "2026-03-31",
-    "PropertyPlantAndEquipmentNet": "2026-03-31",
-    "Goodwill": "2026-03-31"
    }
   },
   "RL": {
@@ -1686,23 +1517,23 @@
   "VEEV": {
    "falta": "deuda",
    "etiquetas": {
-    "NetCashProvidedByUsedInOperatingActivities": "2026-07-31",
+    "NetCashProvidedByUsedInOperatingActivities": "2026-10-31",
     "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": "2018-01-31",
     "PaymentsToAcquirePropertyPlantAndEquipment": "2020-04-30",
-    "ShareBasedCompensation": "2026-07-31",
-    "AllocatedShareBasedCompensationExpense": "2026-07-31",
+    "ShareBasedCompensation": "2026-10-31",
+    "AllocatedShareBasedCompensationExpense": "2026-10-31",
     "DepreciationAndAmortization": "2020-01-31",
     "Depreciation": "2024-01-31",
-    "AmortizationOfIntangibleAssets": "2026-07-31",
-    "CashAndCashEquivalentsAtCarryingValue": "2026-07-31",
-    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-07-31",
-    "AvailableForSaleSecuritiesDebtSecuritiesCurrent": "2026-07-31",
-    "PaymentsForSoftware": "2026-07-31",
-    "StockholdersEquity": "2026-07-31",
-    "AssetsCurrent": "2026-07-31",
-    "LiabilitiesCurrent": "2026-07-31",
-    "PropertyPlantAndEquipmentNet": "2026-07-31",
-    "Goodwill": "2026-07-31",
+    "AmortizationOfIntangibleAssets": "2026-10-31",
+    "CashAndCashEquivalentsAtCarryingValue": "2026-10-31",
+    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-10-31",
+    "AvailableForSaleSecuritiesDebtSecuritiesCurrent": "2026-10-31",
+    "PaymentsForSoftware": "2026-10-31",
+    "StockholdersEquity": "2026-10-31",
+    "AssetsCurrent": "2026-10-31",
+    "LiabilitiesCurrent": "2026-10-31",
+    "PropertyPlantAndEquipmentNet": "2026-10-31",
+    "Goodwill": "2026-10-31",
     "IntangibleAssetsNetExcludingGoodwill": "2015-10-31"
    }
   },
@@ -1767,52 +1598,47 @@
     "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": "2026-09-30",
     "Goodwill": "2026-09-30"
    }
-  },
-  "WEC": {
-   "falta": "inversión",
-   "etiquetas": {
-    "NetCashProvidedByUsedInOperatingActivities": "2026-09-30",
-    "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": "2018-12-31",
-    "PaymentsToAcquirePropertyPlantAndEquipment": "2026-09-30",
-    "PaymentsToAcquireProductiveAssets": "2019-12-31",
-    "AllocatedShareBasedCompensationExpense": "2025-12-31",
-    "DepreciationDepletionAndAmortization": "2026-09-30",
-    "DepreciationAmortizationAndAccretionNet": "2023-12-31",
-    "DepreciationAndAmortization": "2016-12-31",
-    "CashAndCashEquivalentsAtCarryingValue": "2026-09-30",
-    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "2026-09-30",
-    "LongTermDebtNoncurrent": "2026-09-30",
-    "LongTermDebtAndCapitalLeaseObligations": "2024-09-30",
-    "LongTermDebt": "2025-12-31",
-    "LongTermDebtCurrent": "2026-09-30",
-    "LongTermDebtAndCapitalLeaseObligationsCurrent": "2025-12-31",
-    "ShortTermBorrowings": "2026-09-30",
-    "CommercialPaper": "2019-12-31",
-    "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": "2018-12-31",
-    "DebtInstrumentCarryingAmount": "2025-12-31",
-    "DebtInstrumentFairValue": "2014-12-31",
-    "PreferredStockValue": "2026-09-30",
-    "StockholdersEquity": "2017-12-31",
-    "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": "2026-09-30",
-    "AssetsCurrent": "2026-09-30",
-    "LiabilitiesCurrent": "2026-09-30",
-    "PropertyPlantAndEquipmentNet": "2026-09-30",
-    "Goodwill": "2026-09-30",
-    "IntangibleAssetsNetExcludingGoodwill": "2015-12-31"
-   }
   }
  },
  "tasaReal": "Tesoro de EE.UU., curva real (10 años): bono del Tesoro indexado por inflación (TIPS) a 10 años, al 2026-12-03",
  "sinUltimoDato": [
+  "AEP (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
   "BE (último trimestre 2026-09-30)",
-  "CLX (último trimestre 2026-09-30, Yahoo: continuas 0, total 5 (2025-06-30 a 2026-09-30))",
-  "DLR (último trimestre 2026-03-31, Yahoo no coincide, Yahoo: continuas 0, total 5 (2025-09-30 a 2026-09-30))",
-  "FDX (último trimestre 2026-09-30, Yahoo no coincide, Yahoo: continuas 0, total 5 (2025-11-30 a 2026-09-30))",
+  "C (último trimestre 2025-12-31, Yahoo: continuas 0, total 0)",
+  "CAH (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
+  "CLX (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
+  "CNP (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "D (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "DLR (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "DOW (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
+  "DTE (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "DUK (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "ED (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
+  "EIX (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
+  "ETR (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "EVRG (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "EXC (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "FCX (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
+  "FDX (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
   "FDXF (sin datos)",
-  "FE (último trimestre 2026-03-31, Yahoo no coincide, Yahoo: continuas 0, total 5 (2025-06-30 a 2026-09-30))",
+  "FE (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "FERG (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
+  "FRT (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "GD (último trimestre 2026-10-04, Yahoo: continuas 0, total 0)",
+  "HAL (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
   "HONA (último trimestre 2026-09-26)",
-  "LNT (último trimestre 2026-09-30, Yahoo: continuas 0, total 5 (2025-06-30 a 2026-09-30))",
-  "VYLR (último trimestre 2026-09-30, Yahoo: continuas 0, total 4 (2025-03-31 a 2026-09-30))"
+  "LNT (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "MAA (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "NEE (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "NTRS (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "PLD (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "PPL (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "REG (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "SO (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "SRE (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
+  "URI (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)",
+  "VYLR (sin datos)",
+  "WEC (último trimestre 2026-09-30, Yahoo: continuas 0, total 0)"
  ],
  "normalizado": {
   "ABBV": {
@@ -12253,169 +12079,88 @@
     ]
    }
   },
-  "CEG": {
-   "contable": 12.48,
-   "normalizado": 8.4187,
-   "diferencia": "-33%",
+  "CMS": {
+   "contable": 3.33,
+   "normalizado": 2.29,
+   "diferencia": "-31%",
    "metodo": "operativo",
    "armado": {
     "interesesPagadosEnOperativo": false,
     "interesesGanadosEnOperativo": false,
     "asociadasEnOperativo": false,
-    "afudc": false
+    "afudc": true
    },
    "accionesInformadas": true,
-   "ajustes": [
-    {
-     "fin": "2022-03-31",
-     "base": 377,
-     "tasa": 0.249,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 20.5,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": -16,
-       "habitual": -36.5,
-       "eps": 0.045
-      }
-     ]
-    },
-    {
-     "fin": "2022-06-30",
-     "base": 213,
-     "tasa": 0.249,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 19,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": 3,
-       "habitual": -16,
-       "eps": 0.042
-      }
-     ]
-    },
-    {
-     "fin": "2022-09-30",
-     "base": -120,
-     "tasa": 0.249,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 12,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": 0,
-       "habitual": -12,
-       "eps": 0.026
-      }
-     ]
-    },
-    {
-     "fin": "2022-12-31",
-     "base": -239,
-     "tasa": 0.249,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 22,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": 14,
-       "habitual": -8,
-       "eps": 0.046
-      }
-     ]
-    },
-    {
-     "fin": "2023-03-31",
-     "base": -81,
-     "tasa": 0.249,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": -22,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": -26,
-       "habitual": -4,
-       "eps": -0.048
-      }
-     ]
-    },
+   "ajustes": [],
+   "margenes": [
     {
      "fin": "2023-12-31",
-     "base": -206,
-     "tasa": 0.249,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 57,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": 55,
-       "habitual": -2,
-       "eps": 0.11
-      }
-     ]
-    }
-   ],
-   "margenes": [],
-   "trimestres": [
+     "margen": 20.8,
+     "media": 14
+    },
     {
      "fin": "2025-09-30",
-     "base": 952,
-     "ajuste": 0,
-     "tasa": 0.229,
-     "minoritarios": 0.043,
-     "preferidos": 0,
-     "acciones": 313,
-     "antesImp": 1395,
-     "impuesto": 466,
-     "neto": 930,
-     "ebit": 1086
-    },
-    {
-     "fin": "2025-12-31",
-     "base": 484,
-     "ajuste": 0,
-     "tasa": 0.251,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 313,
-     "antesImp": 692,
-     "impuesto": 259,
-     "neto": 432,
-     "ebit": 598
-    },
-    {
-     "fin": "2026-03-31",
-     "base": 2087,
-     "ajuste": 0,
-     "tasa": 0.249,
-     "minoritarios": 0.008,
-     "preferidos": 0,
-     "acciones": 354,
-     "antesImp": 2125,
-     "impuesto": 530,
-     "neto": 1590,
-     "ebit": 2332
+     "margen": 23.8,
+     "media": 19.2
     },
     {
      "fin": "2026-06-30",
-     "base": 303,
+     "margen": 14.4,
+     "media": 19.8
+    }
+   ],
+   "trimestres": [
+    {
+     "fin": "2025-09-30",
+     "base": 280,
      "ajuste": 0,
-     "tasa": 0.249,
-     "minoritarios": 0.008,
-     "preferidos": 0,
-     "acciones": 360,
-     "antesImp": 900,
-     "impuesto": 398,
-     "neto": 513,
-     "ebit": 580
+     "tasa": 0.177,
+     "minoritarios": 0,
+     "preferidos": 2,
+     "acciones": 300.4,
+     "antesImp": 340,
+     "impuesto": 68,
+     "neto": 277,
+     "ebit": 481
+    },
+    {
+     "fin": "2025-12-31",
+     "base": 236,
+     "ajuste": 0,
+     "tasa": 0.179,
+     "minoritarios": 0,
+     "preferidos": 3,
+     "acciones": 304.3,
+     "antesImp": 295,
+     "impuesto": 53,
+     "neto": 289,
+     "ebit": 435
+    },
+    {
+     "fin": "2026-03-31",
+     "base": 289,
+     "ajuste": 0,
+     "tasa": 0.18,
+     "minoritarios": 0,
+     "preferidos": 2,
+     "acciones": 307.1,
+     "antesImp": 362,
+     "impuesto": 85,
+     "neto": 340,
+     "ebit": 490
+    },
+    {
+     "fin": "2026-06-30",
+     "base": 56,
+     "ajuste": 0,
+     "tasa": 0.182,
+     "minoritarios": 0,
+     "preferidos": 3,
+     "acciones": 310.8,
+     "antesImp": 129,
+     "impuesto": 33,
+     "neto": 120,
+     "ebit": 264
     }
    ],
    "crudo": {
@@ -12423,377 +12168,468 @@
      [
       "2024-01-01",
       "2024-06-30",
-      1913000000,
+      695000000,
       "10-Q",
-      "2024-08-06"
+      "2024-07-25"
      ],
      [
       "2024-01-01",
       "2024-06-30",
-      1913000000,
+      695000000,
       "10-Q",
-      "2025-08-07"
+      "2025-07-31"
      ],
      [
       "2024-04-01",
       "2024-06-30",
-      1100000000,
+      283000000,
       "10-Q",
-      "2024-08-06"
+      "2024-07-25"
      ],
      [
       "2024-04-01",
       "2024-06-30",
-      1100000000,
+      283000000,
       "10-Q",
-      "2025-08-07"
+      "2025-07-31"
      ],
      [
       "2024-01-01",
       "2024-09-30",
-      3380000000,
+      1062000000,
       "10-Q",
-      "2024-11-04"
+      "2024-10-31"
      ],
      [
       "2024-01-01",
       "2024-09-30",
-      3380000000,
+      1062000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2024-07-01",
       "2024-09-30",
-      1467000000,
+      367000000,
       "10-Q",
-      "2024-11-04"
+      "2024-10-31"
      ],
      [
       "2024-07-01",
       "2024-09-30",
-      1467000000,
+      367000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2024-01-01",
       "2024-12-31",
-      4352000000,
+      1487000000,
       "10-K",
-      "2025-02-18"
+      "2025-02-11"
      ],
      [
       "2024-01-01",
       "2024-12-31",
-      4352000000,
+      1487000000,
       "10-K",
-      "2026-02-24"
+      "2026-02-10"
      ],
      [
       "2025-01-01",
       "2025-03-31",
-      451000000,
+      494000000,
       "10-Q",
-      "2025-05-06"
+      "2025-04-24"
      ],
      [
       "2025-01-01",
       "2025-03-31",
-      451000000,
+      494000000,
       "10-Q",
-      "2026-05-11"
+      "2026-04-28"
      ],
      [
       "2025-01-01",
       "2025-06-30",
-      1402000000,
+      811000000,
       "10-Q",
-      "2025-08-07"
+      "2025-07-31"
      ],
      [
       "2025-01-01",
       "2025-06-30",
-      1402000000,
+      811000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ],
      [
       "2025-04-01",
       "2025-06-30",
-      951000000,
+      317000000,
       "10-Q",
-      "2025-08-07"
+      "2025-07-31"
      ],
      [
       "2025-04-01",
       "2025-06-30",
-      951000000,
+      317000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ],
      [
       "2025-01-01",
       "2025-09-30",
-      2488000000,
+      1292000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2025-07-01",
       "2025-09-30",
-      1086000000,
+      481000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2025-01-01",
       "2025-12-31",
-      3086000000,
+      1727000000,
       "10-K",
-      "2026-02-24"
+      "2026-02-10"
      ],
      [
       "2026-01-01",
       "2026-03-31",
-      2332000000,
+      490000000,
       "10-Q",
-      "2026-05-11"
+      "2026-04-28"
      ],
      [
       "2026-01-01",
       "2026-06-30",
-      2912000000,
+      754000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ],
      [
       "2026-04-01",
       "2026-06-30",
-      580000000,
+      264000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ]
     ],
     "pt": [
      [
+      "2024-01-01",
+      "2024-06-30",
+      544000000,
+      "10-Q",
+      "2024-07-25"
+     ],
+     [
+      "2024-01-01",
+      "2024-06-30",
+      544000000,
+      "10-Q",
+      "2025-07-31"
+     ],
+     [
       "2024-04-01",
       "2024-06-30",
-      964000000,
+      223000000,
       "10-Q",
-      "2025-08-07"
+      "2024-07-25"
+     ],
+     [
+      "2024-04-01",
+      "2024-06-30",
+      223000000,
+      "10-Q",
+      "2025-07-31"
+     ],
+     [
+      "2024-01-01",
+      "2024-09-30",
+      817000000,
+      "10-Q",
+      "2024-10-31"
+     ],
+     [
+      "2024-01-01",
+      "2024-09-30",
+      817000000,
+      "10-Q",
+      "2025-10-30"
      ],
      [
       "2024-07-01",
       "2024-09-30",
-      1645000000,
+      273000000,
       "10-Q",
-      "2025-11-07"
+      "2024-10-31"
+     ],
+     [
+      "2024-07-01",
+      "2024-09-30",
+      273000000,
+      "10-Q",
+      "2025-10-30"
      ],
      [
       "2024-01-01",
       "2024-12-31",
-      4516000000,
+      1123000000,
       "10-K",
-      "2026-02-24"
+      "2025-02-11"
+     ],
+     [
+      "2024-01-01",
+      "2024-12-31",
+      1123000000,
+      "10-K",
+      "2026-02-10"
      ],
      [
       "2025-01-01",
       "2025-03-31",
-      151000000,
+      358000000,
       "10-Q",
-      "2025-05-06"
+      "2025-04-24"
+     ],
+     [
+      "2025-01-01",
+      "2025-03-31",
+      358000000,
+      "10-Q",
+      "2026-04-28"
+     ],
+     [
+      "2025-01-01",
+      "2025-06-30",
+      613000000,
+      "10-Q",
+      "2025-07-31"
+     ],
+     [
+      "2025-01-01",
+      "2025-06-30",
+      613000000,
+      "10-Q",
+      "2026-07-28"
      ],
      [
       "2025-04-01",
       "2025-06-30",
-      1273000000,
+      255000000,
       "10-Q",
-      "2026-08-06"
+      "2025-07-31"
+     ],
+     [
+      "2025-04-01",
+      "2025-06-30",
+      255000000,
+      "10-Q",
+      "2026-07-28"
+     ],
+     [
+      "2025-01-01",
+      "2025-09-30",
+      953000000,
+      "10-Q",
+      "2025-10-30"
      ],
      [
       "2025-07-01",
       "2025-09-30",
-      1395000000,
+      340000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2025-01-01",
       "2025-12-31",
-      3511000000,
+      1248000000,
       "10-K",
-      "2026-02-24"
+      "2026-02-10"
      ],
      [
       "2026-01-01",
       "2026-03-31",
-      2125000000,
+      362000000,
       "10-Q",
-      "2026-05-11"
+      "2026-04-28"
+     ],
+     [
+      "2026-01-01",
+      "2026-06-30",
+      491000000,
+      "10-Q",
+      "2026-07-28"
      ],
      [
       "2026-04-01",
       "2026-06-30",
-      900000000,
+      129000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ]
     ],
     "ni": [
      [
       "2024-01-01",
       "2024-06-30",
-      1697000000,
+      485000000,
       "10-Q",
-      "2024-08-06"
+      "2024-07-25"
      ],
      [
       "2024-01-01",
       "2024-06-30",
-      1697000000,
+      485000000,
       "10-Q",
-      "2025-08-07"
+      "2025-07-31"
      ],
      [
       "2024-04-01",
       "2024-06-30",
-      814000000,
+      198000000,
       "10-Q",
-      "2024-08-06"
+      "2024-07-25"
      ],
      [
       "2024-04-01",
       "2024-06-30",
-      814000000,
+      198000000,
       "10-Q",
-      "2025-08-07"
+      "2025-07-31"
      ],
      [
       "2024-01-01",
       "2024-09-30",
-      2897000000,
+      738000000,
       "10-Q",
-      "2024-11-04"
+      "2024-10-31"
      ],
      [
       "2024-01-01",
       "2024-09-30",
-      2897000000,
+      738000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2024-07-01",
       "2024-09-30",
-      1200000000,
+      253000000,
       "10-Q",
-      "2024-11-04"
+      "2024-10-31"
      ],
      [
       "2024-07-01",
       "2024-09-30",
-      1200000000,
+      253000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2024-01-01",
       "2024-12-31",
-      3749000000,
+      1003000000,
       "10-K",
-      "2025-02-18"
+      "2025-02-11"
      ],
      [
       "2024-01-01",
       "2024-12-31",
-      3749000000,
+      1003000000,
       "10-K",
-      "2026-02-24"
+      "2026-02-10"
      ],
      [
       "2025-01-01",
       "2025-03-31",
-      118000000,
+      304000000,
       "10-Q",
-      "2025-05-06"
+      "2025-04-24"
      ],
      [
       "2025-01-01",
       "2025-03-31",
-      118000000,
+      304000000,
       "10-Q",
-      "2026-05-11"
+      "2026-04-28"
      ],
      [
       "2025-01-01",
       "2025-06-30",
-      957000000,
+      505000000,
       "10-Q",
-      "2025-08-07"
+      "2025-07-31"
      ],
      [
       "2025-01-01",
       "2025-06-30",
-      957000000,
+      505000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ],
      [
       "2025-04-01",
       "2025-06-30",
-      839000000,
+      201000000,
       "10-Q",
-      "2025-08-07"
+      "2025-07-31"
      ],
      [
       "2025-04-01",
       "2025-06-30",
-      839000000,
+      201000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ],
      [
       "2025-01-01",
       "2025-09-30",
-      1887000000,
+      782000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2025-07-01",
       "2025-09-30",
-      930000000,
+      277000000,
       "10-Q",
-      "2025-11-07"
+      "2025-10-30"
      ],
      [
       "2025-01-01",
       "2025-12-31",
-      2319000000,
+      1071000000,
       "10-K",
-      "2026-02-24"
+      "2026-02-10"
      ],
      [
       "2026-01-01",
       "2026-03-31",
-      1590000000,
+      340000000,
       "10-Q",
-      "2026-05-11"
+      "2026-04-28"
      ],
      [
       "2026-01-01",
       "2026-06-30",
-      2103000000,
+      460000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ],
      [
       "2026-04-01",
       "2026-06-30",
-      513000000,
+      120000000,
       "10-Q",
-      "2026-08-06"
+      "2026-07-28"
      ]
     ]
    }
@@ -20491,6 +20327,513 @@
     ]
    }
   },
+  "ES": {
+   "contable": 3.86,
+   "normalizado": 3.06,
+   "diferencia": "-21%",
+   "metodo": "operativo",
+   "armado": {
+    "interesesPagadosEnOperativo": false,
+    "interesesGanadosEnOperativo": false,
+    "asociadasEnOperativo": false,
+    "afudc": true
+   },
+   "accionesInformadas": true,
+   "ajustes": [],
+   "margenes": [
+    {
+     "fin": "2019-06-30",
+     "margen": 8,
+     "media": 21.9
+    },
+    {
+     "fin": "2024-03-31",
+     "margen": 25.4,
+     "media": 19
+    },
+    {
+     "fin": "2024-12-31",
+     "margen": 11.7,
+     "media": 20.9
+    }
+   ],
+   "trimestres": [
+    {
+     "fin": "2025-09-30",
+     "base": 400,
+     "ajuste": 0,
+     "tasa": 0.342,
+     "minoritarios": 0.005,
+     "preferidos": 1.9,
+     "acciones": 372.3,
+     "antesImp": null,
+     "impuesto": -197,
+     "neto": null,
+     "ebit": 688.7
+    },
+    {
+     "fin": "2025-12-31",
+     "base": 410.6,
+     "ajuste": 0,
+     "tasa": 0.342,
+     "minoritarios": 0.005,
+     "preferidos": 1.9,
+     "acciones": 376.2,
+     "antesImp": null,
+     "impuesto": 61.4,
+     "neto": null,
+     "ebit": 710.5
+    },
+    {
+     "fin": "2026-03-31",
+     "base": 739.3,
+     "ajuste": 0,
+     "tasa": 0.342,
+     "minoritarios": 0.005,
+     "preferidos": 1.9,
+     "acciones": 376.6,
+     "antesImp": null,
+     "impuesto": 203.3,
+     "neto": null,
+     "ebit": 1076.1
+    },
+    {
+     "fin": "2026-06-30",
+     "base": 218,
+     "ajuste": 0,
+     "tasa": 0.342,
+     "minoritarios": 0.005,
+     "preferidos": 1.9,
+     "acciones": 377,
+     "antesImp": null,
+     "impuesto": 79.9,
+     "neto": null,
+     "ebit": 540.9
+    }
+   ],
+   "crudo": {
+    "oi": [
+     [
+      "2024-01-01",
+      "2024-06-30",
+      1448470000,
+      "10-Q",
+      "2024-08-02"
+     ],
+     [
+      "2024-01-01",
+      "2024-06-30",
+      1448470000,
+      "10-Q",
+      "2025-08-04"
+     ],
+     [
+      "2024-04-01",
+      "2024-06-30",
+      602498000,
+      "10-Q",
+      "2024-08-02"
+     ],
+     [
+      "2024-04-01",
+      "2024-06-30",
+      602498000,
+      "10-Q",
+      "2025-08-04"
+     ],
+     [
+      "2024-01-01",
+      "2024-09-30",
+      2060870000,
+      "10-Q",
+      "2024-11-06"
+     ],
+     [
+      "2024-01-01",
+      "2024-09-30",
+      2060870000,
+      "10-Q",
+      "2025-11-06"
+     ],
+     [
+      "2024-07-01",
+      "2024-09-30",
+      612400000,
+      "10-Q",
+      "2024-11-06"
+     ],
+     [
+      "2024-07-01",
+      "2024-09-30",
+      612400000,
+      "10-Q",
+      "2025-11-06"
+     ],
+     [
+      "2024-01-01",
+      "2024-12-31",
+      2408709000,
+      "10-K",
+      "2025-02-14"
+     ],
+     [
+      "2024-01-01",
+      "2024-12-31",
+      2408709000,
+      "10-K",
+      "2026-02-17"
+     ],
+     [
+      "2025-01-01",
+      "2025-03-31",
+      926394000,
+      "10-Q",
+      "2025-05-05"
+     ],
+     [
+      "2025-01-01",
+      "2025-03-31",
+      926394000,
+      "10-Q",
+      "2026-05-07"
+     ],
+     [
+      "2025-01-01",
+      "2025-06-30",
+      1589443000,
+      "10-Q",
+      "2025-08-04"
+     ],
+     [
+      "2025-01-01",
+      "2025-06-30",
+      1589443000,
+      "10-Q",
+      "2026-08-03"
+     ],
+     [
+      "2025-04-01",
+      "2025-06-30",
+      663049000,
+      "10-Q",
+      "2025-08-04"
+     ],
+     [
+      "2025-04-01",
+      "2025-06-30",
+      663049000,
+      "10-Q",
+      "2026-08-03"
+     ],
+     [
+      "2025-01-01",
+      "2025-09-30",
+      2278125000,
+      "10-Q",
+      "2025-11-06"
+     ],
+     [
+      "2025-07-01",
+      "2025-09-30",
+      688682000,
+      "10-Q",
+      "2025-11-06"
+     ],
+     [
+      "2025-01-01",
+      "2025-12-31",
+      2988589000,
+      "10-K",
+      "2026-02-17"
+     ],
+     [
+      "2026-01-01",
+      "2026-03-31",
+      1076148000,
+      "10-Q",
+      "2026-05-07"
+     ],
+     [
+      "2026-01-01",
+      "2026-06-30",
+      1617022000,
+      "10-Q",
+      "2026-08-03"
+     ],
+     [
+      "2026-04-01",
+      "2026-06-30",
+      540874000,
+      "10-Q",
+      "2026-08-03"
+     ]
+    ],
+    "pt": [],
+    "ni": []
+   }
+  },
+  "ESS": {
+   "contable": 6.43,
+   "normalizado": 4.8186,
+   "diferencia": "-25%",
+   "metodo": "operativo",
+   "armado": {
+    "interesesPagadosEnOperativo": false,
+    "interesesGanadosEnOperativo": false,
+    "asociadasEnOperativo": false,
+    "afudc": false
+   },
+   "accionesInformadas": true,
+   "ajustes": [
+    {
+     "fin": "2014-03-31",
+     "base": 16,
+     "tasa": 0.21,
+     "items": [
+      {
+       "cat": "costos de adquisición",
+       "pre": 16.1,
+       "src": "SEC",
+       "tag": "BusinessCombinationAcquisitionRelatedCosts",
+       "informado": 16.1,
+       "habitual": 0,
+       "eps": 0.3
+      }
+     ]
+    }
+   ],
+   "margenes": [
+    {
+     "fin": "2017-12-31",
+     "margen": 40.2,
+     "media": 32.3
+    },
+    {
+     "fin": "2021-03-31",
+     "margen": 55.6,
+     "media": 32.9
+    },
+    {
+     "fin": "2024-12-31",
+     "margen": 67,
+     "media": 35.7
+    }
+   ],
+   "trimestres": [
+    {
+     "fin": "2025-09-30",
+     "base": 163.5,
+     "ajuste": 0,
+     "tasa": 0.21,
+     "minoritarios": 0.052,
+     "preferidos": 0,
+     "acciones": 64.4,
+     "antesImp": null,
+     "impuesto": null,
+     "neto": null,
+     "ebit": 210.4
+    },
+    {
+     "fin": "2025-12-31",
+     "base": 81.9,
+     "ajuste": 0,
+     "tasa": 0.21,
+     "minoritarios": 0.052,
+     "preferidos": 0,
+     "acciones": 64.5,
+     "antesImp": null,
+     "impuesto": null,
+     "neto": null,
+     "ebit": 152.1
+    },
+    {
+     "fin": "2026-03-31",
+     "base": 113.2,
+     "ajuste": 0,
+     "tasa": 0.21,
+     "minoritarios": 0.055,
+     "preferidos": 0,
+     "acciones": 64.5,
+     "antesImp": null,
+     "impuesto": null,
+     "neto": null,
+     "ebit": 155.2
+    },
+    {
+     "fin": "2026-06-30",
+     "base": 56.3,
+     "ajuste": 0,
+     "tasa": 0.21,
+     "minoritarios": 0.055,
+     "preferidos": 0,
+     "acciones": 64.3,
+     "antesImp": null,
+     "impuesto": null,
+     "neto": null,
+     "ebit": 109.4
+    }
+   ],
+   "crudo": {
+    "oi": [
+     [
+      "2024-01-01",
+      "2024-06-30",
+      269809000,
+      "10-Q",
+      "2024-07-31"
+     ],
+     [
+      "2024-01-01",
+      "2024-06-30",
+      269809000,
+      "10-Q",
+      "2025-07-30"
+     ],
+     [
+      "2024-04-01",
+      "2024-06-30",
+      137450000,
+      "10-Q",
+      "2024-07-31"
+     ],
+     [
+      "2024-04-01",
+      "2024-06-30",
+      137450000,
+      "10-Q",
+      "2025-07-30"
+     ],
+     [
+      "2024-01-01",
+      "2024-09-30",
+      398599000,
+      "10-Q",
+      "2024-10-30"
+     ],
+     [
+      "2024-01-01",
+      "2024-09-30",
+      398599000,
+      "10-Q",
+      "2025-10-30"
+     ],
+     [
+      "2024-07-01",
+      "2024-09-30",
+      128790000,
+      "10-Q",
+      "2024-10-30"
+     ],
+     [
+      "2024-07-01",
+      "2024-09-30",
+      128790000,
+      "10-Q",
+      "2025-10-30"
+     ],
+     [
+      "2024-01-01",
+      "2024-12-31",
+      703095000,
+      "10-K",
+      "2025-02-21"
+     ],
+     [
+      "2024-01-01",
+      "2024-12-31",
+      703095000,
+      "10-K",
+      "2026-02-20"
+     ],
+     [
+      "2025-01-01",
+      "2025-03-31",
+      257081000,
+      "10-Q",
+      "2025-04-30"
+     ],
+     [
+      "2025-01-01",
+      "2025-03-31",
+      257081000,
+      "10-Q",
+      "2026-04-29"
+     ],
+     [
+      "2025-01-01",
+      "2025-06-30",
+      536781000,
+      "10-Q",
+      "2025-07-30"
+     ],
+     [
+      "2025-01-01",
+      "2025-06-30",
+      536781000,
+      "10-Q",
+      "2026-07-30"
+     ],
+     [
+      "2025-04-01",
+      "2025-06-30",
+      279700000,
+      "10-Q",
+      "2025-07-30"
+     ],
+     [
+      "2025-04-01",
+      "2025-06-30",
+      279700000,
+      "10-Q",
+      "2026-07-30"
+     ],
+     [
+      "2025-01-01",
+      "2025-09-30",
+      747180000,
+      "10-Q",
+      "2025-10-30"
+     ],
+     [
+      "2025-07-01",
+      "2025-09-30",
+      210399000,
+      "10-Q",
+      "2025-10-30"
+     ],
+     [
+      "2025-01-01",
+      "2025-12-31",
+      899316000,
+      "10-K",
+      "2026-02-20"
+     ],
+     [
+      "2026-01-01",
+      "2026-03-31",
+      155193000,
+      "10-Q",
+      "2026-04-29"
+     ],
+     [
+      "2026-01-01",
+      "2026-06-30",
+      264566000,
+      "10-Q",
+      "2026-07-30"
+     ],
+     [
+      "2026-04-01",
+      "2026-06-30",
+      109373000,
+      "10-Q",
+      "2026-07-30"
+     ]
+    ],
+    "pt": [],
+    "ni": []
+   }
+  },
   "EW": {
    "contable": 1.72,
    "normalizado": 2.9685,
@@ -22021,631 +22364,6 @@
       1603000000,
       "10-Q",
       "2026-11-04"
-     ]
-    ]
-   }
-  },
-  "FCX": {
-   "contable": 2.38,
-   "normalizado": 1.6786,
-   "diferencia": "-29%",
-   "metodo": "operativo",
-   "armado": {
-    "interesesPagadosEnOperativo": false,
-    "interesesGanadosEnOperativo": false,
-    "asociadasEnOperativo": false,
-    "afudc": false
-   },
-   "accionesInformadas": true,
-   "ajustes": [
-    {
-     "fin": "2019-09-30",
-     "base": -96,
-     "tasa": 0.35,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 31,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": 12,
-       "habitual": -19,
-       "eps": 0.012
-      }
-     ]
-    },
-    {
-     "fin": "2019-12-31",
-     "base": 717,
-     "tasa": 0.35,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": -385,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": -404,
-       "habitual": -19,
-       "descartado": true,
-       "eps": null
-      }
-     ]
-    },
-    {
-     "fin": "2020-03-31",
-     "base": -533,
-     "tasa": 0.35,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 39,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": 11,
-       "habitual": -28,
-       "eps": 0.011
-      }
-     ]
-    },
-    {
-     "fin": "2020-06-30",
-     "base": 261,
-     "tasa": 0.35,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 24,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": 0,
-       "habitual": -24,
-       "eps": 0.004
-      }
-     ]
-    },
-    {
-     "fin": "2020-09-30",
-     "base": 823,
-     "tasa": 0.35,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": 26,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": 2,
-       "habitual": -24,
-       "eps": 0.005
-      }
-     ]
-    },
-    {
-     "fin": "2020-12-31",
-     "base": 1646,
-     "tasa": 0.35,
-     "items": [
-      {
-       "cat": "venta de activos fijos",
-       "pre": -473,
-       "src": "SEC",
-       "tag": "GainLossOnDispositionOfAssets1",
-       "informado": -486,
-       "habitual": -13,
-       "eps": -0.091
-      }
-     ]
-    }
-   ],
-   "margenes": [
-    {
-     "fin": "2020-03-31",
-     "margen": -15.5,
-     "media": 16.8
-    },
-    {
-     "fin": "2024-12-31",
-     "margen": 21.7,
-     "media": 27.6
-    },
-    {
-     "fin": "2025-12-31",
-     "margen": 14.4,
-     "media": 27.4
-    }
-   ],
-   "trimestres": [
-    {
-     "fin": "2025-12-31",
-     "base": 749,
-     "ajuste": 0,
-     "tasa": 0.35,
-     "minoritarios": 0.537,
-     "preferidos": 0,
-     "acciones": 1444.3,
-     "antesImp": 766,
-     "impuesto": 202,
-     "neto": 406,
-     "ebit": 811
-    },
-    {
-     "fin": "2026-03-31",
-     "base": 2080,
-     "ajuste": 0,
-     "tasa": 0.35,
-     "minoritarios": 0.51,
-     "preferidos": 0,
-     "acciones": 1444,
-     "antesImp": 2034,
-     "impuesto": 653,
-     "neto": null,
-     "ebit": 2137
-    },
-    {
-     "fin": "2026-06-30",
-     "base": 1945,
-     "ajuste": 0,
-     "tasa": 0.35,
-     "minoritarios": 0.48,
-     "preferidos": 0,
-     "acciones": 1443,
-     "antesImp": 1930,
-     "impuesto": 544,
-     "neto": 984,
-     "ebit": 2003
-    },
-    {
-     "fin": "2026-09-30",
-     "base": 2296,
-     "ajuste": 0,
-     "tasa": 0.35,
-     "minoritarios": 0.412,
-     "preferidos": 0,
-     "acciones": 1442,
-     "antesImp": 2292,
-     "impuesto": 610,
-     "neto": 1174,
-     "ebit": 2353
-    }
-   ],
-   "crudo": {
-    "oi": [
-     [
-      "2024-01-01",
-      "2024-06-30",
-      3683000000,
-      "10-Q",
-      "2024-08-07"
-     ],
-     [
-      "2024-01-01",
-      "2024-06-30",
-      3683000000,
-      "10-Q",
-      "2025-08-08"
-     ],
-     [
-      "2024-04-01",
-      "2024-06-30",
-      2049000000,
-      "10-Q",
-      "2024-08-07"
-     ],
-     [
-      "2024-04-01",
-      "2024-06-30",
-      2049000000,
-      "10-Q",
-      "2025-08-08"
-     ],
-     [
-      "2024-01-01",
-      "2024-09-30",
-      5621000000,
-      "10-Q",
-      "2024-11-08"
-     ],
-     [
-      "2024-01-01",
-      "2024-09-30",
-      5621000000,
-      "10-Q",
-      "2025-11-06"
-     ],
-     [
-      "2024-07-01",
-      "2024-09-30",
-      1938000000,
-      "10-Q",
-      "2024-11-08"
-     ],
-     [
-      "2024-07-01",
-      "2024-09-30",
-      1938000000,
-      "10-Q",
-      "2025-11-06"
-     ],
-     [
-      "2024-01-01",
-      "2024-12-31",
-      6864000000,
-      "10-K",
-      "2025-02-14"
-     ],
-     [
-      "2024-01-01",
-      "2024-12-31",
-      6864000000,
-      "10-K",
-      "2026-02-13"
-     ],
-     [
-      "2025-01-01",
-      "2025-03-31",
-      1303000000,
-      "10-Q",
-      "2025-05-08"
-     ],
-     [
-      "2025-01-01",
-      "2025-03-31",
-      1303000000,
-      "10-Q",
-      "2026-05-08"
-     ],
-     [
-      "2025-01-01",
-      "2025-06-30",
-      3735000000,
-      "10-Q",
-      "2025-08-08"
-     ],
-     [
-      "2025-01-01",
-      "2025-06-30",
-      3735000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2025-04-01",
-      "2025-06-30",
-      2432000000,
-      "10-Q",
-      "2025-08-08"
-     ],
-     [
-      "2025-04-01",
-      "2025-06-30",
-      2432000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-09-30",
-      5707000000,
-      "10-Q",
-      "2025-11-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-09-30",
-      5707000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2025-07-01",
-      "2025-09-30",
-      1972000000,
-      "10-Q",
-      "2025-11-06"
-     ],
-     [
-      "2025-07-01",
-      "2025-09-30",
-      1972000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-12-31",
-      6518000000,
-      "10-K",
-      "2026-02-13"
-     ],
-     [
-      "2026-01-01",
-      "2026-03-31",
-      2137000000,
-      "10-Q",
-      "2026-05-08"
-     ],
-     [
-      "2026-01-01",
-      "2026-06-30",
-      4140000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2026-04-01",
-      "2026-06-30",
-      2003000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2026-01-01",
-      "2026-09-30",
-      6493000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2026-07-01",
-      "2026-09-30",
-      2353000000,
-      "10-Q",
-      "2026-11-06"
-     ]
-    ],
-    "pt": [
-     [
-      "2024-01-01",
-      "2024-06-30",
-      3704000000,
-      "10-Q",
-      "2024-08-07"
-     ],
-     [
-      "2024-01-01",
-      "2024-06-30",
-      3704000000,
-      "10-Q",
-      "2025-08-08"
-     ],
-     [
-      "2024-04-01",
-      "2024-06-30",
-      2030000000,
-      "10-Q",
-      "2024-08-07"
-     ],
-     [
-      "2024-04-01",
-      "2024-06-30",
-      2030000000,
-      "10-Q",
-      "2025-08-08"
-     ],
-     [
-      "2024-01-01",
-      "2024-09-30",
-      5667000000,
-      "10-Q",
-      "2024-11-08"
-     ],
-     [
-      "2024-01-01",
-      "2024-09-30",
-      5667000000,
-      "10-Q",
-      "2025-11-06"
-     ],
-     [
-      "2024-07-01",
-      "2024-09-30",
-      1963000000,
-      "10-Q",
-      "2024-11-08"
-     ],
-     [
-      "2024-07-01",
-      "2024-09-30",
-      1963000000,
-      "10-Q",
-      "2025-11-06"
-     ],
-     [
-      "2024-01-01",
-      "2024-12-31",
-      6907000000,
-      "10-K",
-      "2025-02-14"
-     ],
-     [
-      "2024-01-01",
-      "2024-12-31",
-      6907000000,
-      "10-K",
-      "2026-02-13"
-     ],
-     [
-      "2025-01-01",
-      "2025-03-31",
-      1291000000,
-      "10-Q",
-      "2025-05-08"
-     ],
-     [
-      "2025-01-01",
-      "2025-03-31",
-      1291000000,
-      "10-Q",
-      "2026-05-08"
-     ],
-     [
-      "2025-01-01",
-      "2025-06-30",
-      3682000000,
-      "10-Q",
-      "2025-08-08"
-     ],
-     [
-      "2025-01-01",
-      "2025-06-30",
-      3682000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2025-04-01",
-      "2025-06-30",
-      2391000000,
-      "10-Q",
-      "2025-08-08"
-     ],
-     [
-      "2025-04-01",
-      "2025-06-30",
-      2391000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-09-30",
-      5606000000,
-      "10-Q",
-      "2025-11-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-09-30",
-      5606000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2025-07-01",
-      "2025-09-30",
-      1924000000,
-      "10-Q",
-      "2025-11-06"
-     ],
-     [
-      "2025-07-01",
-      "2025-09-30",
-      1924000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-12-31",
-      6372000000,
-      "10-K",
-      "2026-02-13"
-     ],
-     [
-      "2026-01-01",
-      "2026-03-31",
-      2034000000,
-      "10-Q",
-      "2026-05-08"
-     ],
-     [
-      "2026-01-01",
-      "2026-06-30",
-      3964000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2026-04-01",
-      "2026-06-30",
-      1930000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2026-01-01",
-      "2026-09-30",
-      6256000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2026-07-01",
-      "2026-09-30",
-      2292000000,
-      "10-Q",
-      "2026-11-06"
-     ]
-    ],
-    "ni": [
-     [
-      "2024-01-01",
-      "2024-12-31",
-      1889000000,
-      "DEF 14A",
-      "2026-04-23"
-     ],
-     [
-      "2025-01-01",
-      "2025-06-30",
-      1124000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2025-04-01",
-      "2025-06-30",
-      772000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-09-30",
-      1798000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2025-07-01",
-      "2025-09-30",
-      674000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2025-01-01",
-      "2025-12-31",
-      2204000000,
-      "DEF 14A",
-      "2026-04-23"
-     ],
-     [
-      "2026-01-01",
-      "2026-06-30",
-      1865000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2026-04-01",
-      "2026-06-30",
-      984000000,
-      "10-Q",
-      "2026-08-06"
-     ],
-     [
-      "2026-01-01",
-      "2026-09-30",
-      3039000000,
-      "10-Q",
-      "2026-11-06"
-     ],
-     [
-      "2026-07-01",
-      "2026-09-30",
-      1174000000,
-      "10-Q",
-      "2026-11-06"
      ]
     ]
    }
@@ -35573,658 +35291,6 @@
     ]
    }
   },
-  "KEYS": {
-   "contable": 8.77,
-   "normalizado": 6.2097,
-   "diferencia": "-29%",
-   "metodo": "operativo",
-   "armado": {
-    "interesesPagadosEnOperativo": false,
-    "interesesGanadosEnOperativo": false,
-    "asociadasEnOperativo": false,
-    "afudc": false
-   },
-   "accionesInformadas": true,
-   "ajustes": [
-    {
-     "fin": "2024-10-31",
-     "base": 228,
-     "tasa": 0.201,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 29.5,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 32,
-       "habitual": 2.5,
-       "eps": 0.132
-      }
-     ]
-    },
-    {
-     "fin": "2025-01-31",
-     "base": 217,
-     "tasa": 0.201,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 25,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 28,
-       "habitual": 3,
-       "eps": 0.115
-      }
-     ]
-    },
-    {
-     "fin": "2025-04-30",
-     "base": 208,
-     "tasa": 0.206,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 34.5,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 39,
-       "habitual": 4.5,
-       "eps": 0.158
-      }
-     ]
-    },
-    {
-     "fin": "2025-07-31",
-     "base": 237,
-     "tasa": 0.211,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 19.5,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 31,
-       "habitual": 11.5,
-       "eps": 0.089
-      }
-     ]
-    },
-    {
-     "fin": "2025-10-31",
-     "base": 220,
-     "tasa": 0.215,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 36,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 54,
-       "habitual": 18,
-       "eps": 0.164
-      }
-     ]
-    },
-    {
-     "fin": "2026-01-31",
-     "base": 235,
-     "tasa": 0.216,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 8,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 29,
-       "habitual": 21,
-       "eps": 0.036
-      }
-     ]
-    }
-   ],
-   "margenes": [
-    {
-     "fin": "2024-04-30",
-     "margen": 16,
-     "media": 24.3
-    },
-    {
-     "fin": "2026-04-30",
-     "margen": 23.7,
-     "media": 18.1
-    },
-    {
-     "fin": "2026-07-31",
-     "margen": 25,
-     "media": 19
-    }
-   ],
-   "trimestres": [
-    {
-     "fin": "2025-10-31",
-     "base": 220,
-     "ajuste": 36,
-     "tasa": 0.215,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 172.6,
-     "antesImp": 322,
-     "impuesto": 70,
-     "neto": 233,
-     "ebit": 253
-    },
-    {
-     "fin": "2026-01-31",
-     "base": 235,
-     "ajuste": 8,
-     "tasa": 0.216,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 173,
-     "antesImp": 198,
-     "impuesto": -83,
-     "neto": 281,
-     "ebit": 256
-    },
-    {
-     "fin": "2026-04-30",
-     "base": 400,
-     "ajuste": 0,
-     "tasa": 0.207,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 173,
-     "antesImp": 418,
-     "impuesto": 69,
-     "neto": 349,
-     "ebit": 407
-    },
-    {
-     "fin": "2026-07-31",
-     "base": 455,
-     "ajuste": 0,
-     "tasa": 0.197,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 173,
-     "antesImp": 477,
-     "impuesto": 80,
-     "neto": 397,
-     "ebit": 461
-    }
-   ],
-   "crudo": {
-    "oi": [
-     [
-      "2023-11-01",
-      "2024-07-31",
-      603000000,
-      "10-Q",
-      "2024-08-29"
-     ],
-     [
-      "2023-11-01",
-      "2024-07-31",
-      603000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2024-05-01",
-      "2024-07-31",
-      205000000,
-      "10-Q",
-      "2024-08-29"
-     ],
-     [
-      "2024-05-01",
-      "2024-07-31",
-      205000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2023-11-01",
-      "2024-10-31",
-      833000000,
-      "10-K",
-      "2024-12-17"
-     ],
-     [
-      "2023-11-01",
-      "2024-10-31",
-      833000000,
-      "10-K",
-      "2025-12-17"
-     ],
-     [
-      "2024-11-01",
-      "2025-01-31",
-      218000000,
-      "10-Q",
-      "2025-03-06"
-     ],
-     [
-      "2024-11-01",
-      "2025-01-31",
-      218000000,
-      "10-Q",
-      "2026-03-05"
-     ],
-     [
-      "2024-11-01",
-      "2025-04-30",
-      425000000,
-      "10-Q",
-      "2025-06-03"
-     ],
-     [
-      "2024-11-01",
-      "2025-04-30",
-      425000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2025-02-01",
-      "2025-04-30",
-      207000000,
-      "10-Q",
-      "2025-06-03"
-     ],
-     [
-      "2025-02-01",
-      "2025-04-30",
-      207000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2024-11-01",
-      "2025-07-31",
-      659000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2024-11-01",
-      "2025-07-31",
-      659000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2025-05-01",
-      "2025-07-31",
-      234000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2025-05-01",
-      "2025-07-31",
-      234000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2024-11-01",
-      "2025-10-31",
-      876000000,
-      "10-K",
-      "2025-12-17"
-     ],
-     [
-      "2025-11-01",
-      "2026-01-31",
-      248000000,
-      "10-Q",
-      "2026-03-05"
-     ],
-     [
-      "2025-11-01",
-      "2026-04-30",
-      655000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2026-02-01",
-      "2026-04-30",
-      407000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2025-11-01",
-      "2026-07-31",
-      1116000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2026-05-01",
-      "2026-07-31",
-      461000000,
-      "10-Q",
-      "2026-09-02"
-     ]
-    ],
-    "pt": [
-     [
-      "2023-11-01",
-      "2024-07-31",
-      617000000,
-      "10-Q",
-      "2024-08-29"
-     ],
-     [
-      "2023-11-01",
-      "2024-07-31",
-      617000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2024-05-01",
-      "2024-07-31",
-      213000000,
-      "10-Q",
-      "2024-08-29"
-     ],
-     [
-      "2024-05-01",
-      "2024-07-31",
-      213000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2023-11-01",
-      "2024-10-31",
-      865000000,
-      "10-K",
-      "2024-12-17"
-     ],
-     [
-      "2023-11-01",
-      "2024-10-31",
-      865000000,
-      "10-K",
-      "2025-12-17"
-     ],
-     [
-      "2024-11-01",
-      "2025-01-31",
-      199000000,
-      "10-Q",
-      "2025-03-06"
-     ],
-     [
-      "2024-11-01",
-      "2025-01-31",
-      199000000,
-      "10-Q",
-      "2026-03-05"
-     ],
-     [
-      "2024-11-01",
-      "2025-04-30",
-      519000000,
-      "10-Q",
-      "2025-06-03"
-     ],
-     [
-      "2024-11-01",
-      "2025-04-30",
-      519000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2025-02-01",
-      "2025-04-30",
-      320000000,
-      "10-Q",
-      "2025-06-03"
-     ],
-     [
-      "2025-02-01",
-      "2025-04-30",
-      320000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2024-11-01",
-      "2025-07-31",
-      760000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2024-11-01",
-      "2025-07-31",
-      760000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2025-05-01",
-      "2025-07-31",
-      241000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2025-05-01",
-      "2025-07-31",
-      241000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2024-11-01",
-      "2025-10-31",
-      1082000000,
-      "10-K",
-      "2025-12-17"
-     ],
-     [
-      "2025-11-01",
-      "2026-01-31",
-      198000000,
-      "10-Q",
-      "2026-03-05"
-     ],
-     [
-      "2025-11-01",
-      "2026-04-30",
-      616000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2026-02-01",
-      "2026-04-30",
-      418000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2025-11-01",
-      "2026-07-31",
-      1093000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2026-05-01",
-      "2026-07-31",
-      477000000,
-      "10-Q",
-      "2026-09-02"
-     ]
-    ],
-    "ni": [
-     [
-      "2023-11-01",
-      "2024-07-31",
-      687000000,
-      "10-Q",
-      "2024-08-29"
-     ],
-     [
-      "2023-11-01",
-      "2024-07-31",
-      687000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2024-05-01",
-      "2024-07-31",
-      389000000,
-      "10-Q",
-      "2024-08-29"
-     ],
-     [
-      "2024-05-01",
-      "2024-07-31",
-      389000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2023-11-01",
-      "2024-10-31",
-      614000000,
-      "10-K",
-      "2024-12-17"
-     ],
-     [
-      "2023-11-01",
-      "2024-10-31",
-      614000000,
-      "10-K",
-      "2025-12-17"
-     ],
-     [
-      "2024-11-01",
-      "2025-01-31",
-      169000000,
-      "10-Q",
-      "2025-03-06"
-     ],
-     [
-      "2024-11-01",
-      "2025-01-31",
-      169000000,
-      "10-Q",
-      "2026-03-05"
-     ],
-     [
-      "2024-11-01",
-      "2025-04-30",
-      426000000,
-      "10-Q",
-      "2025-06-03"
-     ],
-     [
-      "2024-11-01",
-      "2025-04-30",
-      426000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2025-02-01",
-      "2025-04-30",
-      257000000,
-      "10-Q",
-      "2025-06-03"
-     ],
-     [
-      "2025-02-01",
-      "2025-04-30",
-      257000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2024-11-01",
-      "2025-07-31",
-      617000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2024-11-01",
-      "2025-07-31",
-      617000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2025-05-01",
-      "2025-07-31",
-      191000000,
-      "10-Q",
-      "2025-08-29"
-     ],
-     [
-      "2025-05-01",
-      "2025-07-31",
-      191000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2024-11-01",
-      "2025-10-31",
-      850000000,
-      "10-K",
-      "2025-12-17"
-     ],
-     [
-      "2025-11-01",
-      "2026-01-31",
-      281000000,
-      "10-Q",
-      "2026-03-05"
-     ],
-     [
-      "2025-11-01",
-      "2026-04-30",
-      630000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2026-02-01",
-      "2026-04-30",
-      349000000,
-      "10-Q",
-      "2026-06-04"
-     ],
-     [
-      "2025-11-01",
-      "2026-07-31",
-      1027000000,
-      "10-Q",
-      "2026-09-02"
-     ],
-     [
-      "2026-05-01",
-      "2026-07-31",
-      397000000,
-      "10-Q",
-      "2026-09-02"
-     ]
-    ]
-   }
-  },
   "KHC": {
    "contable": -2.93,
    "normalizado": 2.061,
@@ -36877,668 +35943,667 @@
     ]
    }
   },
-  "KIM": {
-   "contable": 1.08,
-   "normalizado": 0.7109,
-   "diferencia": "-34%",
-   "metodo": "operativo",
+  "KR": {
+   "contable": 1.8,
+   "normalizado": 4.8787,
+   "diferencia": "171%",
+   "metodo": "impuestos",
    "armado": {
-    "interesesPagadosEnOperativo": false,
-    "interesesGanadosEnOperativo": false,
-    "asociadasEnOperativo": false,
-    "afudc": false
+    "motivo": "costos recurrentes abajo del operativo"
    },
    "accionesInformadas": true,
    "ajustes": [
     {
-     "fin": "2022-06-30",
-     "base": 76.7,
-     "tasa": 0.002,
+     "fin": "2024-08-17",
+     "base": 613,
+     "tasa": 0.222,
      "items": [
       {
-       "cat": "deterioro de activos",
-       "pre": 12.7,
+       "cat": "tenencias de acciones",
+       "pre": 121,
        "src": "SEC",
-       "tag": "AssetImpairmentCharges",
-       "informado": 14.4,
-       "habitual": 1.7,
-       "eps": 0.02
-      }
-     ]
-    },
-    {
-     "fin": "2022-09-30",
-     "base": 91.9,
-     "tasa": 0.002,
-     "items": [
-      {
-       "cat": "deterioro de activos",
-       "pre": 5.3,
-       "src": "SEC",
-       "tag": "AssetImpairmentCharges",
-       "informado": 7.1,
-       "habitual": 1.7,
-       "eps": 0.009
-      }
-     ]
-    },
-    {
-     "fin": "2023-03-31",
-     "base": 111.2,
-     "tasa": 0.003,
-     "items": [
-      {
-       "cat": "deterioro de activos",
-       "pre": 11.2,
-       "src": "SEC",
-       "tag": "AssetImpairmentCharges",
-       "informado": 11.8,
-       "habitual": 0.6,
-       "eps": 0.018
-      }
-     ]
-    },
-    {
-     "fin": "2024-03-31",
-     "base": 56.1,
-     "tasa": 0.001,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 25.2,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 25.2,
+       "tag": "EquitySecuritiesFvNiGainLoss",
+       "informado": 121,
        "habitual": 0,
-       "eps": 0.037
+       "eps": 0.129
       }
      ]
     },
     {
-     "fin": "2025-06-30",
-     "base": 148.6,
-     "tasa": 0.002,
+     "fin": "2024-11-09",
+     "base": 804,
+     "tasa": 0.229,
      "items": [
       {
-       "cat": "deterioro de activos",
-       "pre": 7.2,
+       "cat": "venta de negocios",
+       "pre": -79,
        "src": "SEC",
-       "tag": "AssetImpairmentCharges",
-       "informado": 7.6,
-       "habitual": 0.5,
-       "eps": 0.01
+       "tag": "DisposalGroupNotDiscontinuedOperationGainLossOnDisposal",
+       "informado": -79,
+       "habitual": 0,
+       "eps": -0.083
       }
      ]
     },
     {
-     "fin": "2026-06-30",
-     "base": 144.6,
-     "tasa": 0.001,
+     "fin": "2025-02-01",
+     "base": 736,
+     "tasa": 0.229,
      "items": [
       {
-       "cat": "deterioro de activos",
-       "pre": 6.2,
+       "cat": "venta de activos fijos",
+       "pre": -59,
        "src": "SEC",
-       "tag": "AssetImpairmentCharges",
-       "informado": 6.6,
-       "habitual": 0.4,
-       "eps": 0.009
+       "tag": "GainLossOnDispositionOfAssets1",
+       "informado": -62,
+       "habitual": -3,
+       "eps": -0.065
+      },
+      {
+       "cat": "tenencias de acciones",
+       "pre": 23,
+       "src": "SEC",
+       "tag": "EquitySecuritiesFvNiGainLoss",
+       "informado": 23,
+       "habitual": 0,
+       "eps": 0.025
+      }
+     ]
+    },
+    {
+     "fin": "2025-08-16",
+     "base": 772,
+     "tasa": 0.229,
+     "items": [
+      {
+       "cat": "tenencias de acciones",
+       "pre": -56,
+       "src": "SEC",
+       "tag": "EquitySecuritiesFvNiGainLoss",
+       "informado": -56,
+       "habitual": 0,
+       "eps": -0.065
+      }
+     ]
+    },
+    {
+     "fin": "2025-11-08",
+     "base": -1790,
+     "tasa": 0.221,
+     "items": [
+      {
+       "cat": "reestructuración",
+       "pre": 2585,
+       "src": "SEC",
+       "tag": "RestructuringCostsAndAssetImpairmentCharges",
+       "informado": 2585,
+       "habitual": 0,
+       "eps": 3.067
+      },
+      {
+       "cat": "tenencias de acciones",
+       "pre": 101,
+       "src": "SEC",
+       "tag": "EquitySecuritiesFvNiGainLoss",
+       "informado": 101,
+       "habitual": 0,
+       "eps": 0.12
+      }
+     ]
+    },
+    {
+     "fin": "2026-08-15",
+     "base": 840,
+     "tasa": 0.228,
+     "items": [
+      {
+       "cat": "tenencias de acciones",
+       "pre": -50.5,
+       "src": "SEC",
+       "tag": "EquitySecuritiesFvNiGainLoss",
+       "informado": -34,
+       "habitual": 16.5,
+       "eps": -0.064
       }
      ]
     }
    ],
-   "margenes": [
-    {
-     "fin": "2017-12-31",
-     "margen": 61.2,
-     "media": 29.8
-    },
-    {
-     "fin": "2020-06-30",
-     "margen": 21.6,
-     "media": 44.1
-    },
-    {
-     "fin": "2025-06-30",
-     "margen": 40.6,
-     "media": 33.3
-    }
-   ],
+   "margenes": [],
    "trimestres": [
     {
-     "fin": "2025-09-30",
-     "base": 103,
-     "ajuste": 0,
-     "tasa": 0.002,
-     "minoritarios": 0.022,
-     "preferidos": 7.5,
-     "acciones": 675.4,
-     "antesImp": 113,
-     "impuesto": -0.9,
-     "neto": 137.8,
-     "ebit": 187.2
+     "fin": "2025-11-08",
+     "base": -1790,
+     "ajuste": 2686,
+     "tasa": 0.221,
+     "minoritarios": 0.002,
+     "preferidos": 0,
+     "acciones": 655,
+     "antesImp": -1790,
+     "impuesto": -475,
+     "neto": -1320,
+     "ebit": 980
     },
     {
-     "fin": "2025-12-31",
-     "base": 112.9,
+     "fin": "2026-01-31",
+     "base": 1116,
      "ajuste": 0,
-     "tasa": 0.002,
-     "minoritarios": 0.019,
-     "preferidos": 7.5,
-     "acciones": 652.9,
-     "antesImp": 129.5,
-     "impuesto": 1.1,
-     "neto": 151.2,
-     "ebit": 197.3
+     "tasa": 0.221,
+     "minoritarios": 0.002,
+     "preferidos": 0,
+     "acciones": 655,
+     "antesImp": 1116,
+     "impuesto": 255,
+     "neto": 861,
+     "ebit": 1200
     },
     {
-     "fin": "2026-03-31",
-     "base": 149.4,
+     "fin": "2026-05-23",
+     "base": 1177,
      "ajuste": 0,
-     "tasa": 0.002,
-     "minoritarios": 0.019,
-     "preferidos": 7.5,
-     "acciones": 672.8,
-     "antesImp": 135.5,
-     "impuesto": -0.2,
-     "neto": 164.9,
-     "ebit": 207.8
+     "tasa": 0.221,
+     "minoritarios": 0.001,
+     "preferidos": 0,
+     "acciones": 615,
+     "antesImp": 1177,
+     "impuesto": 273,
+     "neto": 903,
+     "ebit": 1261
     },
     {
-     "fin": "2026-06-30",
-     "base": 144.6,
-     "ajuste": 6.2,
-     "tasa": 0.001,
-     "minoritarios": 0.017,
-     "preferidos": 7.5,
-     "acciones": 672,
-     "antesImp": 122.1,
-     "impuesto": 0,
-     "neto": 153.3,
-     "ebit": 202.4
+     "fin": "2026-08-15",
+     "base": 840,
+     "ajuste": -50.5,
+     "tasa": 0.228,
+     "minoritarios": 0.001,
+     "preferidos": 0,
+     "acciones": 608,
+     "antesImp": 840,
+     "impuesto": 198,
+     "neto": 641,
+     "ebit": 873.5
     }
    ],
    "crudo": {
     "oi": [
      [
-      "2024-01-01",
-      "2024-06-30",
-      291405000,
+      "2024-02-04",
+      "2024-08-17",
+      2109000000,
       "10-Q",
-      "2024-08-02"
+      "2024-09-20"
      ],
      [
-      "2024-01-01",
-      "2024-06-30",
-      291405000,
+      "2024-02-04",
+      "2024-08-17",
+      2109000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2024-04-01",
-      "2024-06-30",
-      160710000,
+      "2024-05-26",
+      "2024-08-17",
+      815000000,
       "10-Q",
-      "2024-08-02"
+      "2024-09-20"
      ],
      [
-      "2024-04-01",
-      "2024-06-30",
-      160710000,
+      "2024-05-26",
+      "2024-08-17",
+      815000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2024-01-01",
-      "2024-09-30",
-      462696000,
+      "2024-02-04",
+      "2024-11-09",
+      2937000000,
       "10-Q",
-      "2024-10-31"
+      "2024-12-13"
      ],
      [
-      "2024-01-01",
-      "2024-09-30",
-      462696000,
+      "2024-02-04",
+      "2024-11-09",
+      2937000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2024-07-01",
-      "2024-09-30",
-      171291000,
+      "2024-08-18",
+      "2024-11-09",
+      828000000,
       "10-Q",
-      "2024-10-31"
+      "2024-12-13"
      ],
      [
-      "2024-07-01",
-      "2024-09-30",
-      171291000,
+      "2024-08-18",
+      "2024-11-09",
+      828000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2024-01-01",
-      "2024-12-31",
-      629088000,
+      "2024-02-04",
+      "2025-02-01",
+      3849000000,
       "10-K",
-      "2025-02-21"
+      "2025-04-01"
      ],
      [
-      "2024-01-01",
-      "2024-12-31",
-      629088000,
+      "2024-02-04",
+      "2025-02-01",
+      3849000000,
       "10-K",
-      "2026-02-20"
+      "2026-03-31"
      ],
      [
-      "2025-01-01",
-      "2025-03-31",
-      180484000,
+      "2025-02-02",
+      "2025-05-24",
+      1322000000,
       "10-Q",
-      "2025-05-02"
+      "2025-06-27"
      ],
      [
-      "2025-01-01",
-      "2025-03-31",
-      180484000,
+      "2025-02-02",
+      "2025-05-24",
+      1322000000,
       "10-Q",
-      "2026-04-30"
+      "2026-06-26"
      ],
      [
-      "2025-01-01",
-      "2025-06-30",
-      386296000,
+      "2025-02-02",
+      "2025-08-16",
+      2185000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2025-01-01",
-      "2025-06-30",
-      386296000,
+      "2025-02-02",
+      "2025-08-16",
+      2185000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2025-04-01",
-      "2025-06-30",
-      205812000,
+      "2025-05-25",
+      "2025-08-16",
+      863000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2025-04-01",
-      "2025-06-30",
-      205812000,
+      "2025-05-25",
+      "2025-08-16",
+      863000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2025-01-01",
-      "2025-09-30",
-      573525000,
+      "2025-02-02",
+      "2025-11-08",
+      644000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2025-07-01",
-      "2025-09-30",
-      187229000,
+      "2025-08-17",
+      "2025-11-08",
+      -1541000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2025-01-01",
-      "2025-12-31",
-      770823000,
+      "2025-02-02",
+      "2026-01-31",
+      1890000000,
       "10-K",
-      "2026-02-20"
+      "2026-03-31"
      ],
      [
-      "2026-01-01",
-      "2026-03-31",
-      207772000,
+      "2026-02-01",
+      "2026-05-23",
+      1407000000,
       "10-Q",
-      "2026-04-30"
+      "2026-06-26"
      ],
      [
-      "2026-01-01",
-      "2026-06-30",
-      403916000,
+      "2026-02-01",
+      "2026-08-15",
+      2378000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2026-04-01",
-      "2026-06-30",
-      196144000,
+      "2026-05-24",
+      "2026-08-15",
+      971000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ]
     ],
     "pt": [
      [
-      "2024-01-01",
-      "2024-06-30",
-      133557000,
+      "2024-02-04",
+      "2024-08-17",
+      1803000000,
       "10-Q",
-      "2024-08-02"
+      "2024-09-20"
      ],
      [
-      "2024-01-01",
-      "2024-06-30",
-      133557000,
+      "2024-02-04",
+      "2024-08-17",
+      1803000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2024-04-01",
-      "2024-06-30",
-      93024000,
+      "2024-05-26",
+      "2024-08-17",
+      613000000,
       "10-Q",
-      "2024-08-02"
+      "2024-09-20"
      ],
      [
-      "2024-04-01",
-      "2024-06-30",
-      93024000,
+      "2024-05-26",
+      "2024-08-17",
+      613000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2024-01-01",
-      "2024-09-30",
-      250914000,
+      "2024-02-04",
+      "2024-11-09",
+      2606000000,
       "10-Q",
-      "2024-10-31"
+      "2024-12-13"
      ],
      [
-      "2024-01-01",
-      "2024-09-30",
-      250914000,
+      "2024-02-04",
+      "2024-11-09",
+      2606000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2024-07-01",
-      "2024-09-30",
-      117357000,
+      "2024-08-18",
+      "2024-11-09",
+      804000000,
       "10-Q",
-      "2024-10-31"
+      "2024-12-13"
      ],
      [
-      "2024-07-01",
-      "2024-09-30",
-      117357000,
+      "2024-08-18",
+      "2024-11-09",
+      804000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2024-01-01",
-      "2024-12-31",
-      351208000,
+      "2024-02-04",
+      "2025-02-01",
+      3342000000,
       "10-K",
-      "2025-02-21"
+      "2025-04-01"
      ],
      [
-      "2024-01-01",
-      "2024-12-31",
-      351208000,
+      "2024-02-04",
+      "2025-02-01",
+      3342000000,
       "10-K",
-      "2026-02-20"
+      "2026-03-31"
      ],
      [
-      "2025-01-01",
-      "2025-03-31",
-      111583000,
+      "2025-02-02",
+      "2025-05-24",
+      1103000000,
       "10-Q",
-      "2025-05-02"
+      "2025-06-27"
      ],
      [
-      "2025-01-01",
-      "2025-03-31",
-      111583000,
+      "2025-02-02",
+      "2025-05-24",
+      1103000000,
       "10-Q",
-      "2026-04-30"
+      "2026-06-26"
      ],
      [
-      "2025-01-01",
-      "2025-06-30",
-      251154000,
+      "2025-02-02",
+      "2025-08-16",
+      1875000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2025-01-01",
-      "2025-06-30",
-      251154000,
+      "2025-02-02",
+      "2025-08-16",
+      1875000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2025-04-01",
-      "2025-06-30",
-      139571000,
+      "2025-05-25",
+      "2025-08-16",
+      772000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2025-04-01",
-      "2025-06-30",
-      139571000,
+      "2025-05-25",
+      "2025-08-16",
+      772000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2025-01-01",
-      "2025-09-30",
-      364178000,
+      "2025-02-02",
+      "2025-11-08",
+      84000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2025-07-01",
-      "2025-09-30",
-      113024000,
+      "2025-08-17",
+      "2025-11-08",
+      -1790000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2025-01-01",
-      "2025-12-31",
-      493635000,
+      "2025-02-02",
+      "2026-01-31",
+      1200000000,
       "10-K",
-      "2026-02-20"
+      "2026-03-31"
      ],
      [
-      "2026-01-01",
-      "2026-03-31",
-      135503000,
+      "2026-02-01",
+      "2026-05-23",
+      1177000000,
       "10-Q",
-      "2026-04-30"
+      "2026-06-26"
      ],
      [
-      "2026-01-01",
-      "2026-06-30",
-      257556000,
+      "2026-02-01",
+      "2026-08-15",
+      2017000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2026-04-01",
-      "2026-06-30",
-      122053000,
+      "2026-05-24",
+      "2026-08-15",
+      840000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ]
     ],
     "ni": [
      [
-      "2024-01-01",
-      "2024-06-30",
-      108764000,
+      "2024-02-04",
+      "2024-08-17",
+      1413000000,
       "10-Q",
-      "2024-08-02"
+      "2024-09-20"
      ],
      [
-      "2024-01-01",
-      "2024-06-30",
-      108764000,
+      "2024-02-04",
+      "2024-08-17",
+      1413000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2024-04-01",
-      "2024-06-30",
-      119738000,
+      "2024-05-26",
+      "2024-08-17",
+      466000000,
       "10-Q",
-      "2024-08-02"
+      "2024-09-20"
      ],
      [
-      "2024-04-01",
-      "2024-06-30",
-      119738000,
+      "2024-05-26",
+      "2024-08-17",
+      466000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2024-01-01",
-      "2024-09-30",
-      244747000,
+      "2024-02-04",
+      "2024-11-09",
+      2031000000,
       "10-Q",
-      "2024-10-31"
+      "2024-12-13"
      ],
      [
-      "2024-01-01",
-      "2024-09-30",
-      244747000,
+      "2024-02-04",
+      "2024-11-09",
+      2031000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2024-07-01",
-      "2024-09-30",
-      135983000,
+      "2024-08-18",
+      "2024-11-09",
+      618000000,
       "10-Q",
-      "2024-10-31"
+      "2024-12-13"
      ],
      [
-      "2024-07-01",
-      "2024-09-30",
-      135983000,
+      "2024-08-18",
+      "2024-11-09",
+      618000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2024-01-01",
-      "2024-12-31",
-      410785000,
+      "2024-02-04",
+      "2025-02-01",
+      2665000000,
       "10-K",
-      "2025-02-21"
+      "2025-04-01"
      ],
      [
-      "2024-01-01",
-      "2024-12-31",
-      410785000,
+      "2024-02-04",
+      "2025-02-01",
+      2665000000,
       "10-K",
-      "2026-02-20"
+      "2026-03-31"
      ],
      [
-      "2024-01-01",
-      "2024-12-31",
-      375700000,
+      "2024-02-04",
+      "2025-02-01",
+      2665000000,
       "DEF 14A",
-      "2026-04-08"
+      "2026-05-13"
      ],
      [
-      "2025-01-01",
-      "2025-03-31",
-      132817000,
+      "2025-02-02",
+      "2025-05-24",
+      866000000,
       "10-Q",
-      "2025-05-02"
+      "2025-06-27"
      ],
      [
-      "2025-01-01",
-      "2025-03-31",
-      132817000,
+      "2025-02-02",
+      "2025-05-24",
+      866000000,
       "10-Q",
-      "2026-04-30"
+      "2026-06-26"
      ],
      [
-      "2025-01-01",
-      "2025-06-30",
-      295803000,
+      "2025-02-02",
+      "2025-08-16",
+      1475000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2025-01-01",
-      "2025-06-30",
-      295803000,
+      "2025-02-02",
+      "2025-08-16",
+      1475000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2025-04-01",
-      "2025-06-30",
-      162986000,
+      "2025-05-25",
+      "2025-08-16",
+      609000000,
       "10-Q",
-      "2025-08-01"
+      "2025-09-19"
      ],
      [
-      "2025-04-01",
-      "2025-06-30",
-      162986000,
+      "2025-05-25",
+      "2025-08-16",
+      609000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2025-01-01",
-      "2025-09-30",
-      433578000,
+      "2025-02-02",
+      "2025-11-08",
+      155000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2025-07-01",
-      "2025-09-30",
-      137775000,
+      "2025-08-17",
+      "2025-11-08",
+      -1320000000,
       "10-Q",
-      "2025-10-30"
+      "2025-12-12"
      ],
      [
-      "2025-01-01",
-      "2025-12-31",
-      584741000,
+      "2025-02-02",
+      "2026-01-31",
+      1016000000,
       "10-K",
-      "2026-02-20"
+      "2026-03-31"
      ],
      [
-      "2025-01-01",
-      "2025-12-31",
-      554400000,
+      "2025-02-02",
+      "2026-01-31",
+      1016000000,
       "DEF 14A",
-      "2026-04-08"
+      "2026-05-13"
      ],
      [
-      "2026-01-01",
-      "2026-03-31",
-      164898000,
+      "2026-02-01",
+      "2026-05-23",
+      903000000,
       "10-Q",
-      "2026-04-30"
+      "2026-06-26"
      ],
      [
-      "2026-01-01",
-      "2026-06-30",
-      318192000,
+      "2026-02-01",
+      "2026-08-15",
+      1543000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ],
      [
-      "2026-04-01",
-      "2026-06-30",
-      153294000,
+      "2026-05-24",
+      "2026-08-15",
+      641000000,
       "10-Q",
-      "2026-08-04"
+      "2026-09-18"
      ]
     ]
    }
@@ -40808,681 +39873,6 @@
     ]
    }
   },
-  "NVDA": {
-   "contable": 9.31,
-   "normalizado": 7.0561,
-   "diferencia": "-24%",
-   "metodo": "operativo",
-   "armado": {
-    "interesesPagadosEnOperativo": false,
-    "interesesGanadosEnOperativo": false,
-    "asociadasEnOperativo": false,
-    "afudc": false
-   },
-   "accionesInformadas": true,
-   "ajustes": [
-    {
-     "fin": "2011-07-31",
-     "base": 178.4,
-     "tasa": 0.082,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 7.6,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 7.6,
-       "habitual": 0,
-       "eps": 0
-      }
-     ]
-    },
-    {
-     "fin": "2011-10-30",
-     "base": 200.6,
-     "tasa": 0.108,
-     "items": [
-      {
-       "cat": "costos de adquisición",
-       "pre": 6.4,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 6.4,
-       "habitual": 0,
-       "eps": 0
-      }
-     ]
-    },
-    {
-     "fin": "2012-01-29",
-     "base": 125.7,
-     "tasa": 0.087,
-     "items": [
-      {
-       "cat": "juicios y contingencias",
-       "pre": 7.3,
-       "src": "SEC",
-       "tag": "LitigationSettlementExpense",
-       "informado": 7.3,
-       "habitual": 0,
-       "eps": 0
-      },
-      {
-       "cat": "costos de adquisición",
-       "pre": 5.1,
-       "src": "SEC",
-       "tag": "BusinessCombinationAcquisitionRelatedCosts",
-       "informado": 5.1,
-       "habitual": 0,
-       "eps": 0
-      }
-     ]
-    },
-    {
-     "fin": "2015-07-26",
-     "base": 73,
-     "tasa": 0.16,
-     "items": [
-      {
-       "cat": "reestructuración",
-       "pre": 89,
-       "src": "SEC",
-       "tag": "RestructuringCharges",
-       "informado": 89,
-       "habitual": 0,
-       "eps": 0.003
-      }
-     ]
-    },
-    {
-     "fin": "2015-10-25",
-     "base": 242,
-     "tasa": 0.149,
-     "items": [
-      {
-       "cat": "reestructuración",
-       "pre": 8,
-       "src": "SEC",
-       "tag": "RestructuringCharges",
-       "informado": 8,
-       "habitual": 0,
-       "eps": 0
-      }
-     ]
-    },
-    {
-     "fin": "2016-01-31",
-     "base": 251,
-     "tasa": 0.16,
-     "items": [
-      {
-       "cat": "reestructuración",
-       "pre": 34,
-       "src": "SEC",
-       "tag": "RestructuringCharges",
-       "informado": 34,
-       "habitual": 0,
-       "eps": 0.001
-      }
-     ]
-    }
-   ],
-   "margenes": [
-    {
-     "fin": "2017-01-29",
-     "margen": 33.7,
-     "media": 20.1
-    },
-    {
-     "fin": "2019-01-27",
-     "margen": 13.3,
-     "media": 34.3
-    },
-    {
-     "fin": "2022-07-31",
-     "margen": 7.4,
-     "media": 31
-    }
-   ],
-   "trimestres": [
-    {
-     "fin": "2025-10-26",
-     "base": 36573,
-     "ajuste": 0,
-     "tasa": 0.132,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 24483,
-     "antesImp": 37936,
-     "impuesto": 6026,
-     "neto": 31910,
-     "ebit": 36010
-    },
-    {
-     "fin": "2026-01-25",
-     "base": 44794,
-     "ajuste": 0,
-     "tasa": 0.135,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 24409.1,
-     "antesImp": 50398,
-     "impuesto": 7438,
-     "neto": 42960,
-     "ebit": 44299
-    },
-    {
-     "fin": "2026-04-26",
-     "base": 53974,
-     "ajuste": 0,
-     "tasa": 0.137,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 24391,
-     "antesImp": 69903,
-     "impuesto": 11582,
-     "neto": 58321,
-     "ebit": 53536
-    },
-    {
-     "fin": "2026-07-26",
-     "base": 64003,
-     "ajuste": 0,
-     "tasa": 0.141,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 24285,
-     "antesImp": 71507,
-     "impuesto": 11819,
-     "neto": 59688,
-     "ebit": 63734
-    }
-   ],
-   "crudo": {
-    "oi": [
-     [
-      "2024-01-29",
-      "2024-07-28",
-      35551000000,
-      "10-Q",
-      "2024-08-28"
-     ],
-     [
-      "2024-01-29",
-      "2024-07-28",
-      35551000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2024-04-29",
-      "2024-07-28",
-      18642000000,
-      "10-Q",
-      "2024-08-28"
-     ],
-     [
-      "2024-04-29",
-      "2024-07-28",
-      18642000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2024-01-29",
-      "2024-10-27",
-      57419000000,
-      "10-Q",
-      "2024-11-20"
-     ],
-     [
-      "2024-01-29",
-      "2024-10-27",
-      57419000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2024-07-29",
-      "2024-10-27",
-      21869000000,
-      "10-Q",
-      "2024-11-20"
-     ],
-     [
-      "2024-07-29",
-      "2024-10-27",
-      21869000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2024-01-29",
-      "2025-01-26",
-      81453000000,
-      "10-K",
-      "2025-02-26"
-     ],
-     [
-      "2024-01-29",
-      "2025-01-26",
-      81453000000,
-      "10-K",
-      "2026-02-25"
-     ],
-     [
-      "2025-01-27",
-      "2025-04-27",
-      21638000000,
-      "10-Q",
-      "2025-05-28"
-     ],
-     [
-      "2025-01-27",
-      "2025-04-27",
-      21638000000,
-      "10-Q",
-      "2026-05-20"
-     ],
-     [
-      "2025-01-27",
-      "2025-07-27",
-      50078000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2025-01-27",
-      "2025-07-27",
-      50078000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2025-04-28",
-      "2025-07-27",
-      28440000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2025-04-28",
-      "2025-07-27",
-      28440000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2025-01-27",
-      "2025-10-26",
-      86088000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2025-07-28",
-      "2025-10-26",
-      36010000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2025-01-27",
-      "2026-01-25",
-      130387000000,
-      "10-K",
-      "2026-02-25"
-     ],
-     [
-      "2026-01-26",
-      "2026-04-26",
-      53536000000,
-      "10-Q",
-      "2026-05-20"
-     ],
-     [
-      "2026-01-26",
-      "2026-07-26",
-      117270000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2026-04-27",
-      "2026-07-26",
-      63734000000,
-      "10-Q",
-      "2026-08-26"
-     ]
-    ],
-    "pt": [
-     [
-      "2024-01-29",
-      "2024-07-28",
-      36493000000,
-      "10-Q",
-      "2024-08-28"
-     ],
-     [
-      "2024-01-29",
-      "2024-07-28",
-      36493000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2024-04-29",
-      "2024-07-28",
-      19214000000,
-      "10-Q",
-      "2024-08-28"
-     ],
-     [
-      "2024-04-29",
-      "2024-07-28",
-      19214000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2024-01-29",
-      "2024-10-27",
-      58809000000,
-      "10-Q",
-      "2024-11-20"
-     ],
-     [
-      "2024-01-29",
-      "2024-10-27",
-      58809000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2024-07-29",
-      "2024-10-27",
-      22316000000,
-      "10-Q",
-      "2024-11-20"
-     ],
-     [
-      "2024-07-29",
-      "2024-10-27",
-      22316000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2024-01-29",
-      "2025-01-26",
-      84026000000,
-      "10-K",
-      "2025-02-26"
-     ],
-     [
-      "2024-01-29",
-      "2025-01-26",
-      84026000000,
-      "10-K",
-      "2026-02-25"
-     ],
-     [
-      "2025-01-27",
-      "2025-04-27",
-      21910000000,
-      "10-Q",
-      "2025-05-28"
-     ],
-     [
-      "2025-01-27",
-      "2025-04-27",
-      21910000000,
-      "10-Q",
-      "2026-05-20"
-     ],
-     [
-      "2025-01-27",
-      "2025-07-27",
-      53117000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2025-01-27",
-      "2025-07-27",
-      53117000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2025-04-28",
-      "2025-07-27",
-      31206000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2025-04-28",
-      "2025-07-27",
-      31206000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2025-01-27",
-      "2025-10-26",
-      91052000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2025-07-28",
-      "2025-10-26",
-      37936000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2025-01-27",
-      "2026-01-25",
-      141450000000,
-      "10-K",
-      "2026-02-25"
-     ],
-     [
-      "2026-01-26",
-      "2026-04-26",
-      69903000000,
-      "10-Q",
-      "2026-05-20"
-     ],
-     [
-      "2026-01-26",
-      "2026-07-26",
-      141410000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2026-04-27",
-      "2026-07-26",
-      71507000000,
-      "10-Q",
-      "2026-08-26"
-     ]
-    ],
-    "ni": [
-     [
-      "2024-01-29",
-      "2024-07-28",
-      31480000000,
-      "10-Q",
-      "2024-08-28"
-     ],
-     [
-      "2024-01-29",
-      "2024-07-28",
-      31480000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2024-04-29",
-      "2024-07-28",
-      16599000000,
-      "10-Q",
-      "2024-08-28"
-     ],
-     [
-      "2024-04-29",
-      "2024-07-28",
-      16599000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2024-01-29",
-      "2024-10-27",
-      50789000000,
-      "10-Q",
-      "2024-11-20"
-     ],
-     [
-      "2024-01-29",
-      "2024-10-27",
-      50789000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2024-07-29",
-      "2024-10-27",
-      19309000000,
-      "10-Q",
-      "2024-11-20"
-     ],
-     [
-      "2024-07-29",
-      "2024-10-27",
-      19309000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2024-01-29",
-      "2025-01-26",
-      72880000000,
-      "10-K",
-      "2025-02-26"
-     ],
-     [
-      "2024-01-29",
-      "2025-01-26",
-      72880000000,
-      "10-K",
-      "2026-02-25"
-     ],
-     [
-      "2024-01-29",
-      "2025-01-26",
-      72880000000,
-      "DEF 14A",
-      "2026-05-12"
-     ],
-     [
-      "2025-01-27",
-      "2025-04-27",
-      18775000000,
-      "10-Q",
-      "2025-05-28"
-     ],
-     [
-      "2025-01-27",
-      "2025-04-27",
-      18775000000,
-      "10-Q",
-      "2026-05-20"
-     ],
-     [
-      "2025-01-27",
-      "2025-07-27",
-      45197000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2025-01-27",
-      "2025-07-27",
-      45197000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2025-04-28",
-      "2025-07-27",
-      26422000000,
-      "10-Q",
-      "2025-08-27"
-     ],
-     [
-      "2025-04-28",
-      "2025-07-27",
-      26422000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2025-01-27",
-      "2025-10-26",
-      77107000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2025-07-28",
-      "2025-10-26",
-      31910000000,
-      "10-Q",
-      "2025-11-19"
-     ],
-     [
-      "2025-01-27",
-      "2026-01-25",
-      120067000000,
-      "10-K",
-      "2026-02-25"
-     ],
-     [
-      "2025-01-27",
-      "2026-01-25",
-      120067000000,
-      "DEF 14A",
-      "2026-05-12"
-     ],
-     [
-      "2026-01-26",
-      "2026-04-26",
-      58321000000,
-      "10-Q",
-      "2026-05-20"
-     ],
-     [
-      "2026-01-26",
-      "2026-07-26",
-      118010000000,
-      "10-Q",
-      "2026-08-26"
-     ],
-     [
-      "2026-04-27",
-      "2026-07-26",
-      59688000000,
-      "10-Q",
-      "2026-08-26"
-     ]
-    ]
-   }
-  },
   "OKTA": {
    "contable": 2.09,
    "normalizado": 1.559,
@@ -44621,9 +43011,9 @@
    }
   },
   "PCG": {
-   "contable": 1.35,
+   "contable": 1.38,
    "normalizado": 1.0081,
-   "diferencia": "-25%",
+   "diferencia": "-27%",
    "metodo": "operativo",
    "armado": {
     "interesesPagadosEnOperativo": false,
@@ -56358,19 +54748,6 @@
    ],
    "trimestres": [
     {
-     "fin": "2025-10-31",
-     "base": 240.9,
-     "ajuste": 0,
-     "tasa": 0.226,
-     "minoritarios": 0,
-     "preferidos": 0,
-     "acciones": 168.9,
-     "antesImp": 312.8,
-     "impuesto": 76.6,
-     "neto": 236.2,
-     "ebit": 240.9
-    },
-    {
      "fin": "2026-01-31",
      "base": 245.9,
      "ajuste": 0,
@@ -56408,6 +54785,19 @@
      "impuesto": 76.1,
      "neto": 273.4,
      "ebit": 275
+    },
+    {
+     "fin": "2026-10-31",
+     "base": 302.1,
+     "ajuste": 0,
+     "tasa": 0.232,
+     "minoritarios": 0,
+     "preferidos": 0,
+     "acciones": 167.7,
+     "antesImp": 376.5,
+     "impuesto": 71.9,
+     "neto": 304.5,
+     "ebit": 302.1
     }
    ],
    "crudo": {
@@ -56532,11 +54922,25 @@
       "2025-11-21"
      ],
      [
+      "2025-02-01",
+      "2025-10-31",
+      670493000,
+      "10-Q",
+      "2026-12-04"
+     ],
+     [
       "2025-08-01",
       "2025-10-31",
       240853000,
       "10-Q",
       "2025-11-21"
+     ],
+     [
+      "2025-08-01",
+      "2025-10-31",
+      240853000,
+      "10-Q",
+      "2026-12-04"
      ],
      [
       "2025-02-01",
@@ -56565,6 +54969,20 @@
       275018000,
       "10-Q",
       "2026-08-27"
+     ],
+     [
+      "2026-02-01",
+      "2026-10-31",
+      850254000,
+      "10-Q",
+      "2026-12-04"
+     ],
+     [
+      "2026-08-01",
+      "2026-10-31",
+      302124000,
+      "10-Q",
+      "2026-12-04"
      ]
     ],
     "pt": [
@@ -56688,11 +55106,25 @@
       "2025-11-21"
      ],
      [
+      "2025-02-01",
+      "2025-10-31",
+      876971000,
+      "10-Q",
+      "2026-12-04"
+     ],
+     [
       "2025-08-01",
       "2025-10-31",
       312786000,
       "10-Q",
       "2025-11-21"
+     ],
+     [
+      "2025-08-01",
+      "2025-10-31",
+      312786000,
+      "10-Q",
+      "2026-12-04"
      ],
      [
       "2025-02-01",
@@ -56721,6 +55153,20 @@
       349530000,
       "10-Q",
       "2026-08-27"
+     ],
+     [
+      "2026-02-01",
+      "2026-10-31",
+      1073513000,
+      "10-Q",
+      "2026-12-04"
+     ],
+     [
+      "2026-08-01",
+      "2026-10-31",
+      376453000,
+      "10-Q",
+      "2026-12-04"
      ]
     ],
     "ni": [
@@ -56851,11 +55297,25 @@
       "2025-11-21"
      ],
      [
+      "2025-02-01",
+      "2025-10-31",
+      664702000,
+      "10-Q",
+      "2026-12-04"
+     ],
+     [
       "2025-08-01",
       "2025-10-31",
       236203000,
       "10-Q",
       "2025-11-21"
+     ],
+     [
+      "2025-08-01",
+      "2025-10-31",
+      236203000,
+      "10-Q",
+      "2026-12-04"
      ],
      [
       "2025-02-01",
@@ -56891,6 +55351,20 @@
       273429000,
       "10-Q",
       "2026-08-27"
+     ],
+     [
+      "2026-02-01",
+      "2026-10-31",
+      838874000,
+      "10-Q",
+      "2026-12-04"
+     ],
+     [
+      "2026-08-01",
+      "2026-10-31",
+      304509000,
+      "10-Q",
+      "2026-12-04"
      ]
     ]
    }
