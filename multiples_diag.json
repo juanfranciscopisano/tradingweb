@@ -192,42 +192,40 @@
  "yahoo": {
   "A": "continuas 0, total 0",
   "ADBE": "continuas 0, total 0",
-  "ACN": "continuas 0, total 0",
   "AEE": "continuas 0, total 0",
+  "ACN": "continuas 0, total 0",
   "AEP": "continuas 0, total 0",
-  "AMAT": "continuas 0, total 0",
   "AVGO": "continuas 0, total 0",
   "AZO": "continuas 0, total 0",
-  "BXP": "continuas 0, total 0",
   "C": "continuas 0, total 0",
+  "BXP": "continuas 0, total 0",
   "CAH": "continuas 0, total 0",
   "CCL": "continuas 0, total 0",
   "CEG": "continuas 0, total 0",
-  "CIEN": "continuas 0, total 0",
   "CLX": "continuas 0, total 0",
   "CMS": "continuas 0, total 0",
   "CNP": "continuas 0, total 0",
   "COST": "continuas 0, total 0",
-  "CTAS": "continuas 0, total 0",
   "D": "continuas 0, total 0",
+  "CTAS": "continuas 0, total 0",
   "DE": "continuas 0, total 0",
   "DLR": "continuas 0, total 0",
   "DOW": "continuas 0, total 0",
   "DRI": "continuas 0, total 0",
-  "DUK": "continuas 0, total 0",
   "DTE": "continuas 0, total 0",
+  "DUK": "continuas 0, total 0",
   "ED": "continuas 0, total 0",
   "EIX": "continuas 0, total 0",
-  "ES": "continuas 0, total 0",
   "ESS": "continuas 0, total 0",
   "EVRG": "continuas 0, total 0",
-  "ETR": "continuas 0, total 0",
   "EXC": "continuas 0, total 0",
-  "FCX": "continuas 0, total 0",
+  "ES": "continuas 0, total 0",
+  "ETR": "continuas 0, total 0",
   "FDS": "continuas 0, total 0",
   "FDX": "continuas 0, total 0",
-  "FERG": "continuas 0, total 0",
+  "FCX": "continuas 0, total 0",
   "FDXF": "continuas 0, total 0",
+  "FERG": "continuas 0, total 0",
   "FE": "continuas 0, total 0",
   "FRT": "continuas 0, total 0",
   "GD": "continuas 0, total 0",
@@ -235,29 +233,29 @@
   "HAL": "continuas 0, total 0",
   "HPE": "continuas 0, total 0",
   "JBL": "continuas 0, total 0",
-  "KIM": "continuas 0, total 0",
   "KEYS": "continuas 0, total 0",
-  "KR": "continuas 0, total 0",
+  "KIM": "continuas 0, total 0",
   "LEN": "continuas 0, total 0",
   "LNT": "continuas 0, total 0",
   "MAA": "continuas 0, total 0",
   "MKC": "continuas 0, total 0",
   "NDSN": "continuas 0, total 0",
+  "MU": "continuas 0, total 0",
   "NEE": "continuas 0, total 0",
   "NKE": "continuas 0, total 0",
   "NTRS": "continuas 0, total 0",
   "ORCL": "continuas 0, total 0",
-  "PAYX": "continuas 0, total 0",
   "PCG": "continuas 0, total 0",
   "PEG": "continuas 0, total 0",
+  "PAYX": "continuas 0, total 0",
   "PLD": "continuas 0, total 0",
   "PPL": "continuas 0, total 0",
   "REG": "continuas 0, total 0",
   "ROST": "continuas 0, total 0",
   "SKYD": "continuas 0, total 0",
   "SO": "continuas 0, total 0",
-  "SNPS": "continuas 0, total 0",
   "SRE": "continuas 0, total 0",
+  "SNPS": "continuas 0, total 0",
   "STZ": "continuas 0, total 0",
   "URI": "continuas 0, total 0",
   "VMRK": "continuas 0, total 0",
@@ -1552,7 +1550,7 @@
    }
   }
  },
- "tasaReal": "Tesoro de EE.UU., curva real (10 años): bono del Tesoro indexado por inflación (TIPS) a 10 años, al 2026-12-10",
+ "tasaReal": "Tesoro de EE.UU., curva real (10 años): bono del Tesoro indexado por inflación (TIPS) a 10 años, al 2026-12-11",
  "sinUltimoDato": [
   "AEP (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
   "BE (último trimestre 2026-09-30)",
@@ -35467,22 +35465,6 @@
    "accionesInformadas": true,
    "ajustes": [
     {
-     "fin": "2024-08-17",
-     "base": 613,
-     "tasa": 0.222,
-     "items": [
-      {
-       "cat": "tenencias de acciones",
-       "pre": 121,
-       "src": "SEC",
-       "tag": "EquitySecuritiesFvNiGainLoss",
-       "informado": 121,
-       "habitual": 0,
-       "eps": 0.129
-      }
-     ]
-    },
-    {
      "fin": "2024-11-09",
      "base": 804,
      "tasa": 0.229,
@@ -35579,23 +35561,26 @@
        "eps": -0.064
       }
      ]
+    },
+    {
+     "fin": "2026-11-07",
+     "base": 869,
+     "tasa": 0.228,
+     "items": [
+      {
+       "cat": "tenencias de acciones",
+       "pre": -60.5,
+       "src": "SEC",
+       "tag": "EquitySecuritiesFvNiGainLoss",
+       "informado": -44,
+       "habitual": 16.5,
+       "eps": -0.079
+      }
+     ]
     }
    ],
    "margenes": [],
    "trimestres": [
-    {
-     "fin": "2025-11-08",
-     "base": -1790,
-     "ajuste": 2686,
-     "tasa": 0.221,
-     "minoritarios": 0.002,
-     "preferidos": 0,
-     "acciones": 655,
-     "antesImp": -1790,
-     "impuesto": -475,
-     "neto": -1320,
-     "ebit": 980
-    },
     {
      "fin": "2026-01-31",
      "base": 1116,
@@ -35634,6 +35619,19 @@
      "impuesto": 198,
      "neto": 641,
      "ebit": 873.5
+    },
+    {
+     "fin": "2026-11-07",
+     "base": 869,
+     "ajuste": -60.5,
+     "tasa": 0.228,
+     "minoritarios": 0.002,
+     "preferidos": 0,
+     "acciones": 591,
+     "antesImp": 869,
+     "impuesto": 204,
+     "neto": 662,
+     "ebit": 892.5
     }
    ],
    "crudo": {
@@ -35758,11 +35756,25 @@
       "2025-12-12"
      ],
      [
+      "2025-02-02",
+      "2025-11-08",
+      644000000,
+      "10-Q",
+      "2026-12-11"
+     ],
+     [
       "2025-08-17",
       "2025-11-08",
       -1541000000,
       "10-Q",
       "2025-12-12"
+     ],
+     [
+      "2025-08-17",
+      "2025-11-08",
+      -1541000000,
+      "10-Q",
+      "2026-12-11"
      ],
      [
       "2025-02-02",
@@ -35791,6 +35803,20 @@
       971000000,
       "10-Q",
       "2026-09-18"
+     ],
+     [
+      "2026-02-01",
+      "2026-11-07",
+      3373000000,
+      "10-Q",
+      "2026-12-11"
+     ],
+     [
+      "2026-08-16",
+      "2026-11-07",
+      996000000,
+      "10-Q",
+      "2026-12-11"
      ]
     ],
     "pt": [
@@ -35914,11 +35940,25 @@
       "2025-12-12"
      ],
      [
+      "2025-02-02",
+      "2025-11-08",
+      84000000,
+      "10-Q",
+      "2026-12-11"
+     ],
+     [
       "2025-08-17",
       "2025-11-08",
       -1790000000,
       "10-Q",
       "2025-12-12"
+     ],
+     [
+      "2025-08-17",
+      "2025-11-08",
+      -1790000000,
+      "10-Q",
+      "2026-12-11"
      ],
      [
       "2025-02-02",
@@ -35947,6 +35987,20 @@
       840000000,
       "10-Q",
       "2026-09-18"
+     ],
+     [
+      "2026-02-01",
+      "2026-11-07",
+      2886000000,
+      "10-Q",
+      "2026-12-11"
+     ],
+     [
+      "2026-08-16",
+      "2026-11-07",
+      869000000,
+      "10-Q",
+      "2026-12-11"
      ]
     ],
     "ni": [
@@ -36077,11 +36131,25 @@
       "2025-12-12"
      ],
      [
+      "2025-02-02",
+      "2025-11-08",
+      155000000,
+      "10-Q",
+      "2026-12-11"
+     ],
+     [
       "2025-08-17",
       "2025-11-08",
       -1320000000,
       "10-Q",
       "2025-12-12"
+     ],
+     [
+      "2025-08-17",
+      "2025-11-08",
+      -1320000000,
+      "10-Q",
+      "2026-12-11"
      ],
      [
       "2025-02-02",
@@ -36117,6 +36185,20 @@
       641000000,
       "10-Q",
       "2026-09-18"
+     ],
+     [
+      "2026-02-01",
+      "2026-11-07",
+      2205000000,
+      "10-Q",
+      "2026-12-11"
+     ],
+     [
+      "2026-08-16",
+      "2026-11-07",
+      662000000,
+      "10-Q",
+      "2026-12-11"
      ]
     ]
    }
