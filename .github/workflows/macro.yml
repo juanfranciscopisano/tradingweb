@@ -3,7 +3,13 @@ name: Series macro (ITCRM, MSCI MERVAL, caución, monedas, tasas de EE.UU. y cie
 on:
   schedule:
     - cron: "23 14 * * 1-5"   # 11:23 de Buenos Aires: el BCRA actualiza la planilla del ITCRM a la mañana
-    - cron: "23 22 * * 1-5"   # y de nuevo a la noche por si la subió tarde
+    # a la noche, después del cierre (17 de Buenos Aires): la caución, el MSCI MERVAL y los cierres de bonos del día, y el
+    # ITCRM por si el BCRA lo subió tarde. Son cuatro porque GitHub atrasa las corridas programadas, a veces varias horas:
+    # alguna tiene que entrar antes de la medianoche de acá
+    - cron: "13 20 * * 1-5"   # 17:13
+    - cron: "13 21 * * 1-5"   # 18:13
+    - cron: "23 22 * * 1-5"   # 19:23
+    - cron: "13 23 * * 1-5"   # 20:13
   workflow_dispatch: {}
 
 permissions:

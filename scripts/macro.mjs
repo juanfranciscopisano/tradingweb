@@ -137,6 +137,17 @@ export async function bajarItcrm({ fetchImpl = fetch, log = console.log, now = n
 // cierre anterior si falta (sirve para la primera corrida y si un día no corrió).
 export const BYMA_INDEX_URL = "https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/index-price";
 const prevWeekday = d => { const t = new Date(d + "T12:00:00Z"); do t.setUTCDate(t.getUTCDate() - 1); while (t.getUTCDay() % 6 === 0); return t.toISOString().slice(0, 10); };
+// fecha y hora de Buenos Aires (UTC−3, sin horario de verano). Las corridas programadas de GitHub llegan con horas de
+// atraso, a veces pasada la medianoche UTC: qué rueda cerró se decide con la hora de acá, no con la UTC
+export function horaBA(now) {
+  const t = new Date(now.getTime() - 3 * 3600000);
+  return { fecha: t.toISOString().slice(0, 10), min: t.getUTCHours() * 60 + t.getUTCMinutes(), hhmm: t.toISOString().slice(11, 16) };
+}
+const CIERRE_BA = 17 * 60;   // 17 hs de Buenos Aires: cerró la rueda del día
+// aviso en el resumen de la corrida de GitHub Actions (y una línea común en el log)
+const aviso = (log, msg) => log((process.env.GITHUB_ACTIONS ? "::warning::" : "") + msg);
+// días hábiles (de lunes a viernes, sin feriados) entre a, excluido, y b, incluido
+const habilesEntre = (a, b) => { let n = 0; for (let d = b; d > a; d = prevWeekday(d)) n++; return n; };
 export function addMsci(hist, m, now = new Date()) {
   const rows = new Map(hist);
   if (!(m && m.date && m.price > 0)) return [...rows].sort((a, b) => a[0].localeCompare(b[0]));
@@ -144,8 +155,9 @@ export function addMsci(hist, m, now = new Date()) {
   const pd = prevWeekday(m.date), lastV = last ? rows.get(last) : null;
   // cierre anterior: solo si falta ese día y no repite el último guardado (si el día hábil anterior fue feriado, es el mismo)
   if (m.previousClosingPrice > 0 && !rows.has(pd) && pd > last && m.previousClosingPrice !== lastV) rows.set(pd, +m.previousClosingPrice.toFixed(2));
-  // el del día, después del cierre (20 UTC = 17 de Buenos Aires)
-  if (now.getUTCHours() >= 20 && m.date === now.toISOString().slice(0, 10)) rows.set(m.date, +m.price.toFixed(2));
+  // el del día: después de las 17 de Buenos Aires, o una corrida atrasada que ya cae en otro día (m.date es la fecha de la rueda)
+  const { fecha: hoy, min } = horaBA(now);
+  if ((m.date === hoy && min >= CIERRE_BA) || m.date < hoy) rows.set(m.date, +m.price.toFixed(2));
   return [...rows].sort((a, b) => a[0].localeCompare(b[0]));
 }
 async function msciMerval({ fetchImpl, root, log, now }) {
@@ -162,12 +174,49 @@ async function msciMerval({ fetchImpl, root, log, now }) {
 // Caución a 1 día: BYMA no publica la historia. A la noche se guarda la más corta del día (1 día, o 3 un viernes) con su
 // promedio ponderado y el monto operado: cauciones.json, c1 = [[fecha, días, TNA promedio ponderada %, monto en millones]].
 export const BYMA_CAU_URL = "https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/cauciones";
-export function addCaucion(hist, list, now = new Date()) {
+// La rueda de una caución: el vencimiento menos los días corridos al vencimiento (la respuesta no trae la fecha de la
+// rueda, pero sí las dos cosas). null si falta alguna
+export function ruedaCaucion(c) {
+  if (!c || !/^\d{4}-\d{2}-\d{2}$/.test(c.maturityDate || "") || !(c.daysToMaturity > 0)) return null;
+  const t = new Date(c.maturityDate + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() - c.daysToMaturity);
+  return t.toISOString().slice(0, 10);
+}
+// Qué fecha guardar, con la hora de Buenos Aires. Después de las 17: la de hoy, salvo que la respuesta diga que es otra
+// rueda (un feriado, en que BYMA sigue mostrando la anterior). Antes de las 17: la de la rueda que trae la respuesta, si ya
+// cerró (una corrida atrasada que cae a la madrugada); durante la rueda, o si la respuesta no la trae, nada.
+// Devuelve { fecha } o { motivo } con por qué no se guarda
+export function fechaCaucion(c, now) {
+  const { fecha: hoy, min, hhmm } = horaBA(now), r = ruedaCaucion(c);
+  if (min >= CIERRE_BA) return { fecha: r && r !== hoy && r < hoy ? r : hoy };
+  if (!r) return { motivo: `son las ${hhmm} de Buenos Aires (antes del cierre) y la respuesta de BYMA no trae la fecha de la rueda` };
+  if (r >= hoy) return { motivo: `la rueda del ${r} todavía no cerró (son las ${hhmm} de Buenos Aires)` };
+  if (habilesEntre(r, hoy) > 5) return { motivo: `la respuesta de BYMA es de la rueda del ${r}, de hace más de una semana` };
+  return { fecha: r };
+}
+export function addCaucion(hist, list, now = new Date(), log = () => {}) {
   const rows = new Map(hist.map(r => [r[0], r]));
-  const hoy = new Date(now.getTime() - 3 * 3600000).toISOString().slice(0, 10);   // fecha de Buenos Aires
+  const fin = () => [...rows.values()].sort((a, b) => a[0].localeCompare(b[0]));
+  const { fecha: hoy, min } = horaBA(now);
+  const ultimo = [...rows.keys()].sort().pop() || "";
+  // la rueda que ya debería estar guardada: la de hoy después del cierre, si no la del día hábil anterior
+  const debida = min >= CIERRE_BA ? hoy : prevWeekday(hoy);
+  const saltea = motivo => {
+    const msg = `cauciones: no se guarda: ${motivo}. Último día guardado: ${ultimo || "ninguno"}`;
+    if (ultimo && habilesEntre(ultimo, debida) >= 2) aviso(log, msg + ` (faltan ${habilesEntre(ultimo, debida)} días hábiles hasta el ${debida}, contando feriados)`);
+    else log(msg);
+    return fin();
+  };
   const c = (list || []).filter(x => x.denominationCcy === "ARS" && x.daysToMaturity > 0 && x.vwap > 0 && x.volumeAmount > 0).sort((a, b) => a.daysToMaturity - b.daysToMaturity)[0];
-  if (c && now.getUTCHours() >= 20) rows.set(hoy, [hoy, c.daysToMaturity, +(c.vwap * 100).toFixed(2), Math.round(c.volumeAmount / 1e6)]);
-  return [...rows.values()].sort((a, b) => a[0].localeCompare(b[0]));
+  if (!c) return saltea("BYMA no trajo cauciones en pesos con operaciones");
+  const f = fechaCaucion(c, now);
+  if (!f.fecha) return saltea(f.motivo);
+  // fuera de horario no se pisa un día que ya estaba (lo guardó una corrida de la noche)
+  if (min < CIERRE_BA && rows.has(f.fecha)) { log(`cauciones: el ${f.fecha} ya estaba guardado`); return fin(); }
+  const fila = [f.fecha, c.daysToMaturity, +(c.vwap * 100).toFixed(2), Math.round(c.volumeAmount / 1e6)];
+  if (ultimo && ultimo < f.fecha && habilesEntre(ultimo, f.fecha) >= 2) aviso(log, `cauciones: entre el ${ultimo} y el ${f.fecha} faltan ${habilesEntre(ultimo, f.fecha) - 1} días hábiles (contando feriados): BYMA no publica la historia, no se pueden recuperar de ahí`);
+  rows.set(f.fecha, fila);
+  log(`cauciones: guardada la rueda del ${f.fecha} (${fila[1]} días, ${fila[2]}%)` + (f.fecha !== hoy ? `, con la fecha de la respuesta de BYMA (son las ${horaBA(now).hhmm} del ${hoy} en Buenos Aires)` : ""));
+  return fin();
 }
 async function caucion({ fetchImpl, root, log, now }) {
   const r = await fetchImpl(BYMA_CAU_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ excludeZeroPxAndQty: true, T2: true, T1: true, T0: true }) });
@@ -175,7 +224,7 @@ async function caucion({ fetchImpl, root, log, now }) {
   const j = await r.json();
   let prev = { c1: [] };
   try { prev = JSON.parse(await readFile(new URL("cauciones.json", root), "utf8")); } catch (e) { /* primera vez */ }
-  const c1 = addCaucion(prev.c1 || [], Array.isArray(j) ? j : j.data || [], now);
+  const c1 = addCaucion(prev.c1 || [], Array.isArray(j) ? j : j.data || [], now, log);
   await writeFile(new URL("cauciones.json", root), JSON.stringify({ asOf: now.toISOString(), src: prev.src || "BYMA, datos abiertos (cauciones en pesos)", cols: ["fecha", "dias", "tna_vwap", "monto_millones"], c1 }));
   log(`cauciones.json: ${c1.length} días` + (c1.length ? `, último ${c1[c1.length - 1].join(" ")}` : ""));
 }
