@@ -160,13 +160,34 @@ export function addMsci(hist, m, now = new Date()) {
   if ((m.date === hoy && min >= CIERRE_BA) || m.date < hoy) rows.set(m.date, +m.price.toFixed(2));
   return [...rows].sort((a, b) => a[0].localeCompare(b[0]));
 }
+// La serie diaria del MSCI MERVAL que BYMA usa en el gráfico de su página (cierre de cada rueda): completa los días que
+// faltan, corrige los que difieren y saca los que no son ruedas (dentro del tramo que cubre BYMA). Así una corrida que no
+// entró a tiempo se recupera sola
+export const BYMA_INDEX_HIST_URL = "https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/chart/index-historical-series/history";
+export function msciConHistoria(rows, h, log = () => {}) {
+  if (!h || h.s !== "ok" || !Array.isArray(h.t) || !h.t.length) return rows;
+  const byma = new Map(h.t.map((t, i) => [new Date(t * 1000 - 3 * 3600000).toISOString().slice(0, 10), h.c[i]]).filter(([d, c]) => /^\d{4}-\d{2}-\d{2}$/.test(d) && c > 0));
+  if (!byma.size) return rows;
+  const desde = [...byma.keys()].sort()[0], hasta = [...byma.keys()].sort().pop();
+  const m = new Map(rows), nuevos = [], cambiados = [], sacados = [];
+  for (const [d, c] of byma) { const v = +c.toFixed(2); if (!m.has(d)) nuevos.push(d); else if (Math.abs(m.get(d) - v) > 0.005) cambiados.push(`${d} ${m.get(d)}→${v}`); m.set(d, v); }
+  for (const d of [...m.keys()]) if (d >= desde && d <= hasta && !byma.has(d)) { sacados.push(d); m.delete(d); }
+  if (nuevos.length || cambiados.length || sacados.length) log(`MSCI MERVAL con la serie de BYMA (${desde} a ${hasta}): ` + [nuevos.length && "completados " + nuevos.join(", "), cambiados.length && "corregidos " + cambiados.join(", "), sacados.length && "sacados (no hubo rueda) " + sacados.join(", ")].filter(Boolean).join("; "));
+  return [...m].sort((a, b) => a[0].localeCompare(b[0]));
+}
 async function msciMerval({ fetchImpl, root, log, now }) {
   const r = await fetchImpl(BYMA_INDEX_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
   if (!r.ok) throw new Error("BYMA índices HTTP " + r.status);
   const j = await r.json(), m = (j.data || j).find?.(x => x.symbol === "MMSCI");
   let prev = { msci: [] };
   try { prev = JSON.parse(await readFile(new URL("merval.json", root), "utf8")); } catch (e) { /* primera vez */ }
-  const msci = addMsci(prev.msci || [], m, now);
+  let msci = addMsci(prev.msci || [], m, now);
+  try {
+    const desde = Math.floor(now.getTime() / 1000) - 45 * 86400, hasta = Math.floor(now.getTime() / 1000) + 86400;
+    const rh = await fetchImpl(`${BYMA_INDEX_HIST_URL}?symbol=MMSCI&resolution=D&from=${desde}&to=${hasta}`);
+    if (!rh.ok) throw new Error("HTTP " + rh.status);
+    msci = msciConHistoria(msci, await rh.json(), log);
+  } catch (e) { log("MSCI MERVAL, serie histórica de BYMA: " + e.message); }
   await writeFile(new URL("merval.json", root), JSON.stringify({ asOf: now.toISOString(), src: "BYMA, datos abiertos (MSCI MERVAL)", desde: "2026-10-16", nota: prev.nota, msci }));
   log(`merval.json: ${msci.length} cierres del MSCI MERVAL` + (msci.length ? `, último ${msci[msci.length - 1].join(" ")}` : ""));
 }
