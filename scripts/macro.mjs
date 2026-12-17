@@ -239,14 +239,32 @@ export function addCaucion(hist, list, now = new Date(), log = () => {}) {
   log(`cauciones: guardada la rueda del ${f.fecha} (${fila[1]} días, ${fila[2]}%)` + (f.fecha !== hoy ? `, con la fecha de la respuesta de BYMA (son las ${horaBA(now).hhmm} del ${hoy} en Buenos Aires)` : ""));
   return fin();
 }
+export function conCaucionesManuales(c1, filas, log = () => {}) {
+  const m = new Map(c1.map(r => [r[0], r])), manual = [], nuevos = [];
+  for (const f of filas || []) {
+    if (!Array.isArray(f) || !/^\d{4}-\d{2}-\d{2}$/.test(f[0]) || !(f[1] > 0) || !(f[2] > 0 && f[2] < 300)) continue;
+    const r = m.get(f[0]);
+    if (r && r[3] != null) continue;   // lo de BYMA manda
+    if (!r) nuevos.push(f[0]);
+    m.set(f[0], [f[0], f[1], +(+f[2]).toFixed(2), null]); manual.push(f[0]);
+  }
+  if (nuevos.length) log(`cauciones: ${nuevos.length} días de cauciones_manual.json (${nuevos.join(", ")})`);
+  return { c1: [...m.values()].sort((a, b) => a[0].localeCompare(b[0])), manual: manual.sort() };
+}
 async function caucion({ fetchImpl, root, log, now }) {
   const r = await fetchImpl(BYMA_CAU_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ excludeZeroPxAndQty: true, T2: true, T1: true, T0: true }) });
   if (!r.ok) throw new Error("BYMA cauciones HTTP " + r.status);
   const j = await r.json();
   let prev = { c1: [] };
   try { prev = JSON.parse(await readFile(new URL("cauciones.json", root), "utf8")); } catch (e) { /* primera vez */ }
-  const c1 = addCaucion(prev.c1 || [], Array.isArray(j) ? j : j.data || [], now, log);
-  await writeFile(new URL("cauciones.json", root), JSON.stringify({ asOf: now.toISOString(), src: prev.src || "BYMA, datos abiertos (cauciones en pesos)", cols: ["fecha", "dias", "tna_vwap", "monto_millones"], c1 }));
+  let c1 = addCaucion(prev.c1 || [], Array.isArray(j) ? j : j.data || [], now, log);
+  // días cargados a mano (cauciones_manual.json): solo los que no tiene la serie, sin monto
+  let manual = [];
+  try {
+    const man = JSON.parse(await readFile(new URL("cauciones_manual.json", root), "utf8"));
+    ({ c1, manual } = conCaucionesManuales(c1, man.filas, log));
+  } catch (e) { if (e.code !== "ENOENT") log("cauciones_manual.json: " + e.message); }
+  await writeFile(new URL("cauciones.json", root), JSON.stringify({ asOf: now.toISOString(), src: prev.src || "BYMA, datos abiertos (cauciones en pesos)", cols: ["fecha", "dias", "tna_vwap", "monto_millones"], manual, c1 }));
   log(`cauciones.json: ${c1.length} días` + (c1.length ? `, último ${c1[c1.length - 1].join(" ")}` : ""));
 }
 
