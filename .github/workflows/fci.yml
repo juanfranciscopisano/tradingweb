@@ -7,11 +7,13 @@ on:
     - cron: "47 11 * * 1-5"   # 8:47
     - cron: "17 13 * * 1-5"   # 10:17
     - cron: "17 22 * * 1-5"   # 19:17, por si llegó tarde
-    # sin día nuevo, cada corrida gasta un inicio de sesión (50 por día) y unos 8 créditos
+    - cron: "47 13 * * 0"     # domingo 10:47: semanal (barrido de todos los fondos y fee del mes), con el saldo del domingo
+    - cron: "47 19 * * 0"     # domingo 16:47: por si la anterior no terminó el barrido
+    # sin día nuevo, cada corrida gasta un inicio de sesión (50 por día) y ningún crédito
   workflow_dispatch:
     inputs:
       modo:
-        description: "diario: lo de la pestaña Fondos (fondos.json); explora: dimensiones, filtros y créditos; cuenta: filas y muestras"
+        description: "diario: lo de la pestaña Fondos (fondos.json); semanal: la diaria más el barrido de todos los fondos y el fee; explora: dimensiones, filtros y créditos; cuenta: filas y muestras; mide: filas y costo de cada consulta de la diaria"
         required: false
         default: "diario"
 
@@ -26,6 +28,9 @@ jobs:
   bajar:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      # las dos del domingo, semanal; el resto de las programadas, diario
+      MODO: ${{ inputs.modo || (github.event_name == 'schedule' && endsWith(github.event.schedule, '* * 0') && 'semanal') || 'diario' }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -35,13 +40,12 @@ jobs:
         run: node scripts/fci1816.mjs
         env:
           API_1816_FCI_KEY: ${{ secrets.API_1816_FCI_KEY }}
-          MODO: ${{ inputs.modo || 'diario' }}
       - name: Commit si cambió
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in fondos.json m1816-fci-explora.json m1816-fci-cuenta.json; do [ -f "$f" ] && git add "$f"; done
+          for f in fondos.json m1816-fci-explora.json m1816-fci-cuenta.json m1816-fci-mide.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
-          git commit -m "1816 FCI: ${{ inputs.modo || 'diario' }}"
+          git commit -m "1816 FCI: $MODO"
           git pull --rebase -q
           git push

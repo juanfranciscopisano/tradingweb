@@ -1,0 +1,122 @@
+{
+ "asOf": "2026-12-22T19:10:55.767Z",
+ "pasos": [
+  {
+   "k": "sondaVacia",
+   "status": 200,
+   "total": 0,
+   "filas": 0,
+   "costo": 0,
+   "error": null
+  },
+  {
+   "k": "sondaUnDia",
+   "status": 200,
+   "total": 1,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "seriePagina1",
+   "status": 200,
+   "total": 70,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "flujosFondo",
+   "status": 200,
+   "total": 1571,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "flujosFondoAct",
+   "status": 200,
+   "total": 1162,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "rendArs",
+   "status": 200,
+   "total": 1304,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "rendArsAct",
+   "status": 200,
+   "total": 1162,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "rendUsd",
+   "status": 200,
+   "total": 299,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "rendUsdAct",
+   "status": 200,
+   "total": 262,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "flujosGerente",
+   "status": 200,
+   "total": 65,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "patrimonioFondo",
+   "status": 200,
+   "total": 1568,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "patrimonioFondoAct",
+   "status": 200,
+   "total": 1162,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "feeFondo",
+   "status": 200,
+   "total": 1568,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  },
+  {
+   "k": "feeFondoAct",
+   "status": 200,
+   "total": 1162,
+   "filas": 1,
+   "costo": 1,
+   "error": null
+  }
+ ],
+ "usadoAntes": 8837,
+ "fecha": "2026-12-21",
+ "activos": 1162,
+ "activosUsd": 262,
+ "usadoDespues": 8850
+}

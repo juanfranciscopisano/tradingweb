@@ -42,6 +42,43 @@ async function cuenta(api, log) {
   return out;
 }
 
+// MODO=mide: cuántas filas trae cada consulta de la diaria y cuánto cobra, con páginas de una fila (los rankings cobran
+// las filas que devuelven). Prueba también el filtro por nombre con los fondos que tienen patrimonio → m1816-fci-mide.json
+async function mide(api, log, prev) {
+  const out = { asOf: new Date().toISOString(), pasos: [] };
+  const usado = async () => (await api.get("/v1/creditos/balance")).j?.daily?.used ?? null;
+  let u = await usado(); out.usadoAntes = u;
+  const q = async (k, path, body) => {
+    const r = await api.post(path, body), u2 = await usado();
+    const p = { k, status: r.status, total: r.j?.pagination?.total ?? null, filas: filas(r.j).length, costo: u2 != null && u != null ? u2 - u : null, error: r.status !== 200 ? String(r.j?.message || r.j?.error || "").slice(0, 200) : null };
+    out.pasos.push(p); u = u2; log("mide " + JSON.stringify(p));
+    return p;
+  };
+  const hoy = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10), fecha = prev.fecha, mesF = mesDe(fecha);
+  const act = prev.fondos.map(f => f[0]), actUsd = prev.fondos.filter(f => /^us[db]$/.test(f[3] || "")).map(f => f[0]);
+  out.fecha = fecha; out.activos = act.length; out.activosUsd = actUsd.length;
+  const S = "/v1/fci/series", RF = "/v1/fci/net-inflows/ranking", RR = "/v1/fci/nav-return/ranking";
+  await q("sondaVacia", S, { fields: ["aum"], group: "total", dateCompression: "day", dateStart: corrida(hoy, 1), currency: "ars" });
+  await q("sondaUnDia", S, { fields: ["aum"], group: "total", dateCompression: "day", dateStart: fecha, dateEnd: fecha, currency: "ars" });
+  const pag = await q("seriePagina1", S, { fields: ["aum"], group: "fundType", dateCompression: "day", dateStart: corrida(fecha, -9), dateEnd: fecha, page: 1, pageSize: 1 });
+  await q("flujosFondo", RF, { group: "fundName", currency: "ars", date: fecha, page: 1, pageSize: 1 });
+  await q("flujosFondoAct", RF, { group: "fundName", currency: "ars", date: fecha, filter: { fundName: act }, page: 1, pageSize: 1 });
+  await q("rendArs", RR, { filter: { isReferenceClass: true }, navReturnType: "direct", currency: "ars", date: fecha, page: 1, pageSize: 1 });
+  await q("rendArsAct", RR, { filter: { isReferenceClass: true, fundName: act }, navReturnType: "direct", currency: "ars", date: fecha, page: 1, pageSize: 1 });
+  await q("rendUsd", RR, { filter: { isReferenceClass: true, fundCurrency: ["usd", "usb"] }, navReturnType: "direct", currency: "usd", date: fecha, page: 1, pageSize: 1 });
+  await q("rendUsdAct", RR, { filter: { isReferenceClass: true, fundName: actUsd }, navReturnType: "direct", currency: "usd", date: fecha, page: 1, pageSize: 1 });
+  await q("flujosGerente", RF, { group: "managerName", currency: "ars", date: fecha, page: 1, pageSize: 1 });
+  // las series: si la página de una fila cobra una fila, se cuentan igual; si cobra todo, solo una prueba chica del filtro
+  if (pag.costo != null && pag.costo <= 2) {
+    await q("patrimonioFondo", S, { fields: ["aum"], group: "fundName", dateCompression: "day", dateStart: fecha, dateEnd: fecha, page: 1, pageSize: 1 });
+    await q("patrimonioFondoAct", S, { fields: ["aum"], group: "fundName", dateCompression: "day", dateStart: fecha, dateEnd: fecha, filter: { fundName: act }, page: 1, pageSize: 1 });
+    await q("feeFondo", S, { fields: ["feeTotal"], group: "fundName", dateCompression: "month", dateStart: mesF, page: 1, pageSize: 1 });
+    await q("feeFondoAct", S, { fields: ["feeTotal"], group: "fundName", dateCompression: "month", dateStart: mesF, filter: { fundName: act }, page: 1, pageSize: 1 });
+  } else await q("patrimonioFondo5", S, { fields: ["aum"], group: "fundName", dateCompression: "day", dateStart: fecha, dateEnd: fecha, filter: { fundName: act.slice(0, 5) } });
+  out.usadoDespues = u;
+  return out;
+}
+
 // todas las páginas de una consulta
 async function todas(api, path, body, max = 15000) {
   const rows = []; let page = 1, total = null, meta = null;
@@ -77,30 +114,44 @@ export function diasVentanas(fecha, totalArs) {
 
 // Corrida diaria incremental: lo ya bajado queda en fondos.json y cada corrida baja desde lo último que había. Cada paso
 // mira antes el saldo del día (10.000 créditos) y, si no alcanza, queda pendiente para la corrida siguiente.
-export async function diario(api, { log = console.log, prev = null, hoy = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10), margen = 300 } = {}) {
+// Lo que se pide por fondo (suscripciones, patrimonio, rendimientos) se filtra a los fondos que tenían patrimonio en la
+// corrida anterior: 1816 devuelve unos 1.570 fondos y solo unos 1.160 tienen patrimonio, y cobra cada fila. Una vez por
+// semana (barrido, el domingo) se piden todos, para sumar los fondos nuevos, y el fee de cada fondo si cambió el mes.
+export async function diario(api, { log = console.log, prev = null, hoy = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10), margen = 300, barrido = false } = {}) {
   const v2 = prev && prev.v === 2;
   const o = v2 ? prev : { v: 2, total: {}, totalMes: {}, tiposDia: [], tipos: [], flujosTipo: {}, gerentes: [], flujosGerente: {}, fondos: [], flujosFondo: {}, rend: {}, clases: {} };
   const pendAntes = v2 ? (prev.pendiente || []) : [];
   o.asOf = new Date().toISOString(); o.fuente = "1816 (datos diarios de la CAFCI)"; o.errores = {}; o.pendiente = [];
   const saldo = async () => { const d = (await api.get("/v1/creditos/balance")).j?.daily; return d && d.limit != null ? d.limit - d.used : Infinity; };
   let libre = await saldo();
-  let solo = null;   // sin día nuevo: solo lo que quedó pendiente
+  const inicio = libre, costos = {};
+  let solo = null, hechos = 0;   // sin día nuevo: solo lo que quedó pendiente (y el barrido, si toca)
   const paso = async (k, est, f) => {
     if (solo && !solo.has(k)) return;
     if (est > libre - margen) { o.pendiente.push(k); log(`fci ${k}: queda pendiente (necesita unos ${est} créditos y quedan ${libre})`); return; }
+    const antes = libre;
     try { await f(); } catch (e) { o.errores[k] = String(e.message || e).slice(0, 200); log(`fci ${k}: ${e.message}`); if (/402/.test(e.message)) throw e; }
-    libre = await saldo();
+    libre = await saldo(); hechos++;
+    if (antes !== Infinity) costos[k] = antes - libre;
   };
 
-  // 1. ¿hay datos nuevos? El total de la industria en pesos desde tres días antes del último que había
+  // 1. ¿hay datos nuevos? Una sonda pide el total de la industria solo desde el día siguiente al último que había: sin
+  // día nuevo vuelve vacía y no cobra. Con día nuevo, el total desde tres días antes del último (la CAFCI corrige)
   const ult = (o.total.ars || []).at(-1)?.[0];
-  const desdeT = ult ? corrida(ult, -3) : corrida(hoy, -120);
-  const { rows: tA } = await series(api, { fields: ["aum", "netinflows"], group: "total", dateCompression: "day", dateStart: desdeT, currency: "ars" });
-  const fecha = tA.map(x => x.date).sort().at(-1);
-  if (!fecha) { log("1816 FCI: no vino el total de la industria"); return null; }
-  if (v2 && fecha === prev.fecha && !pendAntes.length) { log("1816 FCI: sin datos nuevos (último " + fecha + ")"); return null; }
-  if (v2 && fecha === prev.fecha) solo = new Set(pendAntes);
-  o.total.ars = reemplazar(o.total.ars, desdeT, tA.map(x => [x.date, r0(x.aum), r0(x.netinflows)])).filter(r => r[0] >= corrida(fecha, -400));
+  let fecha = null;
+  if (v2 && ult && prev.fecha) {
+    const { rows } = await series(api, { fields: ["aum"], group: "total", dateCompression: "day", dateStart: corrida(ult, 1), currency: "ars" });
+    if (!rows.length) fecha = prev.fecha;
+  }
+  if (!fecha) {
+    const desdeT = ult ? corrida(ult, -3) : corrida(hoy, -120);
+    const { rows: tA } = await series(api, { fields: ["aum", "netinflows"], group: "total", dateCompression: "day", dateStart: desdeT, currency: "ars" });
+    fecha = tA.map(x => x.date).sort().at(-1);
+    if (!fecha) { log("1816 FCI: no vino el total de la industria"); return null; }
+    o.total.ars = reemplazar(o.total.ars, desdeT, tA.map(x => [x.date, r0(x.aum), r0(x.netinflows)])).filter(r => r[0] >= corrida(fecha, -400));
+  }
+  if (v2 && fecha === prev.fecha && !pendAntes.length && !barrido) { log("1816 FCI: sin datos nuevos (último " + fecha + ")"); return null; }
+  if (v2 && fecha === prev.fecha) solo = new Set(barrido ? [...pendAntes, "flujosFondo", "patrimonioFondo", "feeFondo"] : pendAntes);
   const mesF = mesDe(fecha), mesAnt = v2 && prev.fecha ? mesDe(prev.fecha) : mesF;
   libre = await saldo();
 
@@ -136,33 +187,43 @@ export async function diario(api, { log = console.log, prev = null, hoy = new Da
     for (const cur of MONEDAS) { const { rows } = await todas(api, "/v1/fci/net-inflows/ranking", { group: "fundType", currency: cur, date: fecha }); o.flujosTipo[cur] = Object.fromEntries(rows.map(x => [x.fundType, VENT.map(k => r0(x[k]))])); }
   });
 
-  // 4. fondos: tipo, gerente y suscripciones (del ranking), patrimonio del último día y fee (una vez por mes)
-  const nF = Object.keys(o.flujosFondo).length || 1600, porNombre = new Map(o.fondos.map(f => [f[0], f]));
+  // 4. fondos: tipo, gerente y suscripciones (del ranking), patrimonio del último día y fee (una vez por mes, en el
+  // barrido). Fuera del barrido, solo los fondos que tenían patrimonio en la corrida anterior
+  const porNombre = new Map(o.fondos.map(f => [f[0], f]));
+  const activos = !barrido && v2 && o.fondos.length >= 500 ? o.fondos.map(f => f[0]) : null;
+  const deActivos = activos ? { filter: { fundName: activos } } : {}, nF = activos ? activos.length + 20 : 1650;
   const fila = n => { if (!porNombre.has(n)) porNombre.set(n, [n, null, null, null, null, null, null, null]); return porNombre.get(n); };
+  let barridoOk = 0;
   await paso("flujosFondo", nF, async () => {
-    const { rows } = await todas(api, "/v1/fci/net-inflows/ranking", { group: "fundName", currency: "ars", date: fecha });
+    const { rows } = await todas(api, "/v1/fci/net-inflows/ranking", { group: "fundName", currency: "ars", date: fecha, ...deActivos });
     o.flujosFondo = {};
     for (const x of rows) { const f = fila(x.fundName); [f[1], f[2], f[3], f[4], f[5]] = [x.fundType, x.fundSubType, x.fundCurrency, x.managerName, x.custodyName]; o.flujosFondo[x.fundName] = VENT.map(k => r0(x[k])); }
+    if (!activos) barridoOk++;
   });
   await paso("patrimonioFondo", nF, async () => {
-    const { rows } = await series(api, { fields: ["aum"], group: "fundName", dateCompression: "day", dateStart: fecha, dateEnd: fecha });
+    const { rows } = await series(api, { fields: ["aum"], group: "fundName", dateCompression: "day", dateStart: fecha, dateEnd: fecha, ...deActivos });
     for (const f of porNombre.values()) f[6] = null;
     for (const x of rows) fila(x.fundName)[6] = r0(x.aum);
     o.fondosFecha = fecha;
-  });
-  if (o.feeMes !== mesF.slice(0, 7)) await paso("feeFondo", nF, async () => {
-    const { rows } = await series(api, { fields: ["feeTotal"], group: "fundName", dateCompression: "month", dateStart: mesF });
-    for (const x of rows) fila(x.fundName)[7] = r6(x.feeTotal);
-    o.feeMes = mesF.slice(0, 7);
+    if (!activos) barridoOk++;
   });
   o.fondos = [...porNombre.values()].filter(f => f[6] > 0 && f[1]);
   for (const n of Object.keys(o.flujosFondo)) if (!porNombre.get(n) || !(porNombre.get(n)[6] > 0)) delete o.flujosFondo[n];
+  if (barridoOk === 2) o.barridoFecha = hoy;
+  const nombres = o.fondos.length >= 500 ? o.fondos.map(f => f[0]) : null;
+  if ((barrido || !o.feeMes) && o.feeMes !== mesF.slice(0, 7)) await paso("feeFondo", nombres ? nombres.length + 20 : 1650, async () => {
+    const { rows } = await series(api, { fields: ["feeTotal"], group: "fundName", dateCompression: "month", dateStart: mesF, ...(nombres ? { filter: { fundName: nombres } } : {}) });
+    for (const x of rows) { const f = porNombre.get(x.fundName); if (f) f[7] = r6(x.feeTotal); }
+    o.feeMes = mesF.slice(0, 7);
+  });
 
-  // 5. rendimientos directos de la cuota de referencia (en pesos; los fondos en dólares también en dólar implícito, que
-  // es el tipo de cambio de cada fondo y da su rendimiento en dólares). TNA y TEA se calculan en la página
-  await paso("rend", (Object.keys(o.rend.directo || {}).length || 1300) + 320, async () => {
-    const { rows, meta } = await todas(api, "/v1/fci/nav-return/ranking", { filter: { isReferenceClass: true }, navReturnType: "direct", currency: "ars", date: fecha });
-    const { rows: u } = await todas(api, "/v1/fci/nav-return/ranking", { filter: { isReferenceClass: true, fundCurrency: ["usd", "usb"] }, navReturnType: "direct", currency: "usd", date: fecha });
+  // 5. rendimientos directos de la cuota de referencia de los fondos con patrimonio (en pesos; los fondos en dólares
+  // también en dólar implícito, que es el tipo de cambio de cada fondo y da su rendimiento en dólares). TNA y TEA se
+  // calculan en la página
+  const nUsd = nombres ? o.fondos.filter(f => /^us[db]$/.test(f[3] || "")).map(f => f[0]) : null;
+  await paso("rend", (nombres ? nombres.length + nUsd.length : 1650) + 20, async () => {
+    const { rows, meta } = await todas(api, "/v1/fci/nav-return/ranking", { filter: nombres ? { isReferenceClass: true, fundName: nombres } : { isReferenceClass: true }, navReturnType: "direct", currency: "ars", date: fecha });
+    const { rows: u } = nUsd && !nUsd.length ? { rows: [] } : await todas(api, "/v1/fci/nav-return/ranking", { filter: nUsd ? { isReferenceClass: true, fundName: nUsd } : { isReferenceClass: true, fundCurrency: ["usd", "usb"] }, navReturnType: "direct", currency: "usd", date: fecha });
     o.rend = { directo: Object.fromEntries(rows.map(x => [x.fundName, VENT.map(k => r6(x[k]))])), directoUsd: Object.fromEntries(u.map(x => [x.fundName, VENT.map(k => r6(x[k]))])) };
     o.clases = Object.fromEntries(rows.map(x => [x.fundName, x.className]));
     o.rendFecha = meta?.date || fecha; o.rendDias = diasVentanas(o.rendFecha, o.total.ars);
@@ -182,26 +243,30 @@ export async function diario(api, { log = console.log, prev = null, hoy = new Da
     o.gerentes = o.gerentes.filter(r => r[0] >= mesAnt).concat(rows.map(x => [x.date, x.managerName, r0(x.aum), r0(x.feeRevenueTotal), null, null])).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
     o.gerentesHist = true;
   });
-  if (solo && o.pendiente.length === pendAntes.length && !Object.keys(o.errores).length) { log("1816 FCI: sigue pendiente " + o.pendiente.join(", ")); return null; }
+  if (solo && !hechos) { log("1816 FCI: sigue pendiente " + o.pendiente.join(", ")); return null; }
   o.gerentes = o.gerentes.filter(r => r[0] >= masMeses(mesF, -36));
   o.fecha = fecha;
-  o.creditos = libre === Infinity ? null : { libresHoy: libre };
+  o.creditos = libre === Infinity ? null : { libresHoy: libre, corrida: inicio - libre, pasos: costos };
   return o;
 }
 
 export async function main({ fetchImpl = fetch, log = console.log, root = new URL("../", import.meta.url) } = {}) {
   const key = process.env.API_1816_FCI_KEY, modo = process.env.MODO || "diario";
-  const archivo = modo === "explora" ? "m1816-fci-explora.json" : modo === "cuenta" ? "m1816-fci-cuenta.json" : "fondos.json";
+  const archivo = modo === "explora" ? "m1816-fci-explora.json" : modo === "cuenta" ? "m1816-fci-cuenta.json" : modo === "mide" ? "m1816-fci-mide.json" : "fondos.json";
   if (!key) { log("sin API_1816_FCI_KEY en los secretos del repo"); if (modo === "explora") await writeFile(new URL(archivo, root), JSON.stringify({ asOf: new Date().toISOString(), error: "sin API_1816_FCI_KEY" })); return; }
   const api = cliente({ key, fetchImpl, log, modulo: "fci" });
   try {
     await api.login();
     if (modo === "explora") await writeFile(new URL(archivo, root), JSON.stringify(await explora(api, log), null, 1));
     else if (modo === "cuenta") await writeFile(new URL(archivo, root), JSON.stringify(await cuenta(api, log), null, 1));
+    else if (modo === "mide") await writeFile(new URL(archivo, root), JSON.stringify(await mide(api, log, JSON.parse(await readFile(new URL("fondos.json", root), "utf8"))), null, 1));
     else {
       let prev = null; try { prev = JSON.parse(await readFile(new URL(archivo, root), "utf8")); } catch (e) {}
-      const out = await diario(api, { log, prev });
-      if (out) { await writeFile(new URL(archivo, root), JSON.stringify(out)); log("1816 FCI: datos al " + out.fecha + (out.pendiente.length ? "; pendiente: " + out.pendiente.join(", ") : "") + "; quedan " + (out.creditos?.libresHoy ?? "?") + " créditos hoy"); }
+      // semanal (los domingos): la diaria más el barrido, si pasaron 6 días o más desde el último
+      const hoy = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
+      const barrido = modo === "semanal" && (!prev?.barridoFecha || dif(hoy, prev.barridoFecha) >= 6);
+      const out = await diario(api, { log, prev, hoy, barrido });
+      if (out) { await writeFile(new URL(archivo, root), JSON.stringify(out)); log("1816 FCI: datos al " + out.fecha + (barrido ? (out.barridoFecha === hoy ? "; barrido hecho" : "; barrido pendiente") : "") + (out.pendiente.length ? "; pendiente: " + out.pendiente.join(", ") : "") + "; la corrida gastó " + (out.creditos?.corrida ?? "?") + " (" + Object.entries(out.creditos?.pasos || {}).map(([k, v]) => k + " " + v).join(", ") + "); quedan " + (out.creditos?.libresHoy ?? "?") + " créditos hoy"); }
     }
   } catch (e) {
     log("1816 FCI: " + e.message);
