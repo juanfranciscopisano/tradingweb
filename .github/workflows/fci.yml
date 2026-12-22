@@ -7,11 +7,12 @@ on:
     - cron: "47 11 * * 1-5"   # 8:47
     - cron: "17 13 * * 1-5"   # 10:17
     - cron: "17 22 * * 1-5"   # 19:17, por si llegó tarde
+    - cron: "47 12 * * 6,0"   # sábado y domingo 9:47: la diaria más la semanal (gerentes y fee de cada fondo), con el saldo del fin de semana
     # sin día nuevo, cada corrida gasta un inicio de sesión (50 por día) y unos 8 créditos
   workflow_dispatch:
     inputs:
       modo:
-        description: "diario: lo de la pestaña Fondos (fondos.json); explora: dimensiones, filtros y créditos; cuenta: filas y muestras"
+        description: "diario: lo de la pestaña Fondos (fondos.json); semanal: la diaria más gerentes y fee de cada fondo; explora: dimensiones, filtros y créditos; cuenta: filas y muestras"
         required: false
         default: "diario"
 
@@ -35,7 +36,8 @@ jobs:
         run: node scripts/fci1816.mjs
         env:
           API_1816_FCI_KEY: ${{ secrets.API_1816_FCI_KEY }}
-          MODO: ${{ inputs.modo || 'diario' }}
+          # sin modo (corridas programadas), el script elige: semanal el sábado y el domingo, diario el resto
+          MODO: ${{ inputs.modo || '' }}
       - name: Commit si cambió
         run: |
           git config user.name "github-actions[bot]"
