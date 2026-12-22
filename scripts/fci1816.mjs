@@ -42,6 +42,43 @@ async function cuenta(api, log) {
   return out;
 }
 
+// MODO=mide: cuántas filas trae cada consulta de la diaria y cuánto cobra, con páginas de una fila (los rankings cobran
+// las filas que devuelven). Prueba también el filtro por nombre con los fondos que tienen patrimonio → m1816-fci-mide.json
+async function mide(api, log, prev) {
+  const out = { asOf: new Date().toISOString(), pasos: [] };
+  const usado = async () => (await api.get("/v1/creditos/balance")).j?.daily?.used ?? null;
+  let u = await usado(); out.usadoAntes = u;
+  const q = async (k, path, body) => {
+    const r = await api.post(path, body), u2 = await usado();
+    const p = { k, status: r.status, total: r.j?.pagination?.total ?? null, filas: filas(r.j).length, costo: u2 != null && u != null ? u2 - u : null, error: r.status !== 200 ? String(r.j?.message || r.j?.error || "").slice(0, 200) : null };
+    out.pasos.push(p); u = u2; log("mide " + JSON.stringify(p));
+    return p;
+  };
+  const hoy = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10), fecha = prev.fecha, mesF = mesDe(fecha);
+  const act = prev.fondos.map(f => f[0]), actUsd = prev.fondos.filter(f => /^us[db]$/.test(f[3] || "")).map(f => f[0]);
+  out.fecha = fecha; out.activos = act.length; out.activosUsd = actUsd.length;
+  const S = "/v1/fci/series", RF = "/v1/fci/net-inflows/ranking", RR = "/v1/fci/nav-return/ranking";
+  await q("sondaVacia", S, { fields: ["aum"], group: "total", dateCompression: "day", dateStart: corrida(hoy, 1), currency: "ars" });
+  await q("sondaUnDia", S, { fields: ["aum"], group: "total", dateCompression: "day", dateStart: fecha, dateEnd: fecha, currency: "ars" });
+  const pag = await q("seriePagina1", S, { fields: ["aum"], group: "fundType", dateCompression: "day", dateStart: corrida(fecha, -9), dateEnd: fecha, page: 1, pageSize: 1 });
+  await q("flujosFondo", RF, { group: "fundName", currency: "ars", date: fecha, page: 1, pageSize: 1 });
+  await q("flujosFondoAct", RF, { group: "fundName", currency: "ars", date: fecha, filter: { fundName: act }, page: 1, pageSize: 1 });
+  await q("rendArs", RR, { filter: { isReferenceClass: true }, navReturnType: "direct", currency: "ars", date: fecha, page: 1, pageSize: 1 });
+  await q("rendArsAct", RR, { filter: { isReferenceClass: true, fundName: act }, navReturnType: "direct", currency: "ars", date: fecha, page: 1, pageSize: 1 });
+  await q("rendUsd", RR, { filter: { isReferenceClass: true, fundCurrency: ["usd", "usb"] }, navReturnType: "direct", currency: "usd", date: fecha, page: 1, pageSize: 1 });
+  await q("rendUsdAct", RR, { filter: { isReferenceClass: true, fundName: actUsd }, navReturnType: "direct", currency: "usd", date: fecha, page: 1, pageSize: 1 });
+  await q("flujosGerente", RF, { group: "managerName", currency: "ars", date: fecha, page: 1, pageSize: 1 });
+  // las series: si la página de una fila cobra una fila, se cuentan igual; si cobra todo, solo una prueba chica del filtro
+  if (pag.costo != null && pag.costo <= 2) {
+    await q("patrimonioFondo", S, { fields: ["aum"], group: "fundName", dateCompression: "day", dateStart: fecha, dateEnd: fecha, page: 1, pageSize: 1 });
+    await q("patrimonioFondoAct", S, { fields: ["aum"], group: "fundName", dateCompression: "day", dateStart: fecha, dateEnd: fecha, filter: { fundName: act }, page: 1, pageSize: 1 });
+    await q("feeFondo", S, { fields: ["feeTotal"], group: "fundName", dateCompression: "month", dateStart: mesF, page: 1, pageSize: 1 });
+    await q("feeFondoAct", S, { fields: ["feeTotal"], group: "fundName", dateCompression: "month", dateStart: mesF, filter: { fundName: act }, page: 1, pageSize: 1 });
+  } else await q("patrimonioFondo5", S, { fields: ["aum"], group: "fundName", dateCompression: "day", dateStart: fecha, dateEnd: fecha, filter: { fundName: act.slice(0, 5) } });
+  out.usadoDespues = u;
+  return out;
+}
+
 // todas las páginas de una consulta
 async function todas(api, path, body, max = 15000) {
   const rows = []; let page = 1, total = null, meta = null;
@@ -191,13 +228,14 @@ export async function diario(api, { log = console.log, prev = null, hoy = new Da
 
 export async function main({ fetchImpl = fetch, log = console.log, root = new URL("../", import.meta.url) } = {}) {
   const key = process.env.API_1816_FCI_KEY, modo = process.env.MODO || "diario";
-  const archivo = modo === "explora" ? "m1816-fci-explora.json" : modo === "cuenta" ? "m1816-fci-cuenta.json" : "fondos.json";
+  const archivo = modo === "explora" ? "m1816-fci-explora.json" : modo === "cuenta" ? "m1816-fci-cuenta.json" : modo === "mide" ? "m1816-fci-mide.json" : "fondos.json";
   if (!key) { log("sin API_1816_FCI_KEY en los secretos del repo"); if (modo === "explora") await writeFile(new URL(archivo, root), JSON.stringify({ asOf: new Date().toISOString(), error: "sin API_1816_FCI_KEY" })); return; }
   const api = cliente({ key, fetchImpl, log, modulo: "fci" });
   try {
     await api.login();
     if (modo === "explora") await writeFile(new URL(archivo, root), JSON.stringify(await explora(api, log), null, 1));
     else if (modo === "cuenta") await writeFile(new URL(archivo, root), JSON.stringify(await cuenta(api, log), null, 1));
+    else if (modo === "mide") await writeFile(new URL(archivo, root), JSON.stringify(await mide(api, log, JSON.parse(await readFile(new URL("fondos.json", root), "utf8"))), null, 1));
     else {
       let prev = null; try { prev = JSON.parse(await readFile(new URL(archivo, root), "utf8")); } catch (e) {}
       const out = await diario(api, { log, prev });
