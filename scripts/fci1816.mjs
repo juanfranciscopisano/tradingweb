@@ -126,9 +126,9 @@ export async function diario(api, { log = console.log, prev = null, hoy = new Da
   let libre = await saldo();
   const inicio = libre, costos = {};
   let solo = null, hechos = 0;   // sin día nuevo: solo lo que quedó pendiente (y el barrido, si toca)
-  const paso = async (k, est, f) => {
+  const paso = async (k, est, f, m = margen) => {
     if (solo && !solo.has(k)) return;
-    if (est > libre - margen) { o.pendiente.push(k); log(`fci ${k}: queda pendiente (necesita unos ${est} créditos y quedan ${libre})`); return; }
+    if (est > libre - m) { o.pendiente.push(k); log(`fci ${k}: queda pendiente (necesita unos ${est} créditos y quedan ${libre})`); return; }
     const antes = libre;
     try { await f(); } catch (e) { o.errores[k] = String(e.message || e).slice(0, 200); log(`fci ${k}: ${e.message}`); if (/402/.test(e.message)) throw e; }
     libre = await saldo(); hechos++;
@@ -219,15 +219,31 @@ export async function diario(api, { log = console.log, prev = null, hoy = new Da
 
   // 5. rendimientos directos de la cuota de referencia de los fondos con patrimonio (en pesos; los fondos en dólares
   // también en dólar implícito, que es el tipo de cambio de cada fondo y da su rendimiento en dólares). TNA y TEA se
-  // calculan en la página
-  const nUsd = nombres ? o.fondos.filter(f => /^us[db]$/.test(f[3] || "")).map(f => f[0]) : null;
-  await paso("rend", (nombres ? nombres.length + nUsd.length : 1650) + 20, async () => {
-    const { rows, meta } = await todas(api, "/v1/fci/nav-return/ranking", { filter: nombres ? { isReferenceClass: true, fundName: nombres } : { isReferenceClass: true }, navReturnType: "direct", currency: "ars", date: fecha });
+  // calculan en la página. Si el saldo no alcanza para todos, van por partes: primero los subtipos de la tabla de money
+  // market y el resto de los money market, después los más grandes, hasta donde entre; lo que falta queda en rendFaltan
+  // y la corrida siguiente del mismo día de datos pide solo eso (con un día nuevo se piden todos otra vez)
+  const esUsd = f => /^us[db]$/.test(f[3] || ""), costo = xs => xs.length + xs.filter(esUsd).length;
+  const PRIORIDAD = ["Money Market ARS Clásico", "Money Market USD Clásico", "Renta Fija ARS Lecap", "Renta Fija USD linked"];
+  const reintento = !!(solo && solo.has("rend") && o.rendFecha === fecha && o.rendFaltan?.length);
+  let pedir = nombres ? (reintento ? o.fondos.filter(f => o.rendFaltan.includes(f[0])) : o.fondos) : null, parcial = false;
+  if (pedir && costo(pedir) + 20 > libre - margen && (!solo || solo.has("rend"))) {
+    const orden = f => PRIORIDAD.includes(f[2]) ? 0 : f[1] === "Money Market" ? 1 : 2;
+    const cand = [...pedir].sort((x, y) => orden(x) - orden(y) || (y[6] || 0) - (x[6] || 0)), lugar = libre - Math.round(margen / 3) - 20, sub = [];
+    let c = 0; for (const f of cand) { const k = esUsd(f) ? 2 : 1; if (c + k > lugar) break; c += k; sub.push(f); }
+    if (sub.length >= 50) { log(`fci rend: por partes, ${sub.length} de ${pedir.length} fondos (quedan ${libre} créditos)`); pedir = sub; parcial = true; }
+  }
+  const nAct = pedir ? pedir.map(f => f[0]) : null, nUsd = pedir ? pedir.filter(esUsd).map(f => f[0]) : null;
+  await paso("rend", (pedir ? costo(pedir) : 1650) + 20, async () => {
+    const { rows, meta } = await todas(api, "/v1/fci/nav-return/ranking", { filter: nAct ? { isReferenceClass: true, fundName: nAct } : { isReferenceClass: true }, navReturnType: "direct", currency: "ars", date: fecha });
     const { rows: u } = nUsd && !nUsd.length ? { rows: [] } : await todas(api, "/v1/fci/nav-return/ranking", { filter: nUsd ? { isReferenceClass: true, fundName: nUsd } : { isReferenceClass: true, fundCurrency: ["usd", "usb"] }, navReturnType: "direct", currency: "usd", date: fecha });
-    o.rend = { directo: Object.fromEntries(rows.map(x => [x.fundName, VENT.map(k => r6(x[k]))])), directoUsd: Object.fromEntries(u.map(x => [x.fundName, VENT.map(k => r6(x[k]))])) };
-    o.clases = Object.fromEntries(rows.map(x => [x.fundName, x.className]));
+    const d = Object.fromEntries(rows.map(x => [x.fundName, VENT.map(k => r6(x[k]))])), du = Object.fromEntries(u.map(x => [x.fundName, VENT.map(k => r6(x[k]))])), cl = Object.fromEntries(rows.map(x => [x.fundName, x.className]));
+    if (reintento) { Object.assign(o.rend.directo, d); Object.assign(o.rend.directoUsd, du); Object.assign(o.clases, cl); }
+    else { o.rend = { directo: d, directoUsd: du }; o.clases = cl; }
     o.rendFecha = meta?.date || fecha; o.rendDias = diasVentanas(o.rendFecha, o.total.ars);
-  });
+    const pedidos = new Set(nAct || []);
+    o.rendFaltan = parcial ? (reintento ? o.rendFaltan : o.fondos.map(f => f[0])).filter(n => !pedidos.has(n)) : [];
+  }, parcial ? Math.round(margen / 3) : margen);
+  if (o.rendFaltan?.length && !o.pendiente.includes("rend")) o.pendiente.push("rend");
 
   // 6. gerentes: el mes en curso (y el anterior si cambió) completo; la historia de 2 años, solo patrimonio y facturación
   await paso("gerentes", 600, async () => {
