@@ -190,18 +190,17 @@
   }
  },
  "yahoo": {
-  "A": "continuas 0, total 0",
+  "AEP": "continuas 0, total 0",
   "ADBE": "continuas 0, total 0",
   "AEE": "continuas 0, total 0",
-  "AEP": "continuas 0, total 0",
+  "CAH": "continuas 0, total 0",
   "BXP": "continuas 0, total 0",
   "C": "continuas 0, total 0",
-  "CAH": "continuas 0, total 0",
-  "CEG": "continuas 0, total 0",
   "CCL": "continuas 0, total 0",
+  "CEG": "continuas 0, total 0",
   "CLX": "continuas 0, total 0",
-  "CNP": "continuas 0, total 0",
   "CMS": "continuas 0, total 0",
+  "CNP": "continuas 0, total 0",
   "CTAS": "continuas 0, total 0",
   "D": "continuas 0, total 0",
   "DLR": "continuas 0, total 0",
@@ -212,13 +211,13 @@
   "DUK": "continuas 0, total 0",
   "ED": "continuas 0, total 0",
   "EIX": "continuas 0, total 0",
-  "ES": "continuas 0, total 0",
   "ESS": "continuas 0, total 0",
   "ETR": "continuas 0, total 0",
   "EVRG": "continuas 0, total 0",
   "EXC": "continuas 0, total 0",
-  "FCX": "continuas 0, total 0",
+  "ES": "continuas 0, total 0",
   "FDS": "continuas 0, total 0",
+  "FCX": "continuas 0, total 0",
   "FERG": "continuas 0, total 0",
   "FDX": "continuas 0, total 0",
   "FDXF": "continuas 0, total 0",
@@ -235,9 +234,9 @@
   "NEE": "continuas 0, total 0",
   "NKE": "continuas 0, total 0",
   "NTRS": "continuas 0, total 0",
-  "PEG": "continuas 0, total 0",
-  "PAYX": "continuas 0, total 0",
   "PCG": "continuas 0, total 0",
+  "PAYX": "continuas 0, total 0",
+  "PEG": "continuas 0, total 0",
   "PEP": "continuas 0, total 0",
   "PLD": "continuas 0, total 0",
   "PPL": "continuas 0, total 0",
@@ -250,8 +249,8 @@
   "URI": "continuas 0, total 0",
   "VMRK": "continuas 0, total 0",
   "VYLR": "continuas 0, total 0",
-  "WMB": "continuas 0, total 0",
-  "WEC": "continuas 0, total 0"
+  "WEC": "continuas 0, total 0",
+  "WMB": "continuas 0, total 0"
  },
  "cajaDeuda": {
   "ADP": {
@@ -1540,7 +1539,7 @@
    }
   }
  },
- "tasaReal": "Tesoro de EE.UU., curva real (10 años): bono del Tesoro indexado por inflación (TIPS) a 10 años, al 2026-12-18",
+ "tasaReal": "Tesoro de EE.UU., curva real (10 años): bono del Tesoro indexado por inflación (TIPS) a 10 años, al 2026-12-21",
  "sinUltimoDato": [
   "AEP (último trimestre 2026-03-31, Yahoo: continuas 0, total 0)",
   "BE (último trimestre 2026-09-30)",
@@ -32803,8 +32802,8 @@
    }
   },
   "IP": {
-   "contable": -6.43,
-   "normalizado": 0.2532,
+   "contable": -5.7514,
+   "normalizado": 0.2265,
    "diferencia": "distinto signo",
    "metodo": "impuestos",
    "armado": null,
@@ -32822,7 +32821,7 @@
        "tag": "GainLossOnSaleOfBusiness",
        "informado": -51,
        "habitual": 0,
-       "eps": -0.075
+       "eps": -0.067
       },
       {
        "cat": "reestructuración",
@@ -32831,7 +32830,7 @@
        "tag": "RestructuringCharges",
        "informado": 39,
        "habitual": 1.5,
-       "eps": 0.055
+       "eps": 0.049
       }
      ]
     },
@@ -32847,7 +32846,7 @@
        "tag": "RestructuringCharges",
        "informado": 342,
        "habitual": 21,
-       "eps": 0.477
+       "eps": 0.427
       },
       {
        "cat": "deterioro de activos",
@@ -32856,7 +32855,7 @@
        "tag": "AssetImpairmentCharges",
        "informado": 31,
        "habitual": 0,
-       "eps": 0.046
+       "eps": 0.041
       }
      ]
     },
@@ -32872,7 +32871,7 @@
        "tag": "GoodwillImpairmentLoss",
        "informado": 2467,
        "habitual": 0,
-       "eps": 3.64
+       "eps": 3.256
       },
       {
        "cat": "reestructuración",
@@ -32881,7 +32880,7 @@
        "tag": "RestructuringCharges",
        "informado": 162,
        "habitual": 21,
-       "eps": 0.208
+       "eps": 0.186
       }
      ]
     },
@@ -32897,7 +32896,7 @@
        "tag": "RestructuringCharges",
        "informado": 23,
        "habitual": 42,
-       "eps": -0.029
+       "eps": -0.026
       }
      ]
     },
@@ -32923,7 +32922,7 @@
        "tag": "GainLossOnSaleOfBusiness",
        "informado": -11,
        "habitual": 0,
-       "eps": -0.016
+       "eps": -0.015
       }
      ]
     },
@@ -32939,7 +32938,7 @@
        "tag": "GoodwillImpairmentLoss",
        "informado": 1377,
        "habitual": 0,
-       "eps": 1.99
+       "eps": 1.78
       }
      ]
     }
@@ -32953,7 +32952,7 @@
      "tasa": 0.215,
      "minoritarios": 0,
      "preferidos": 0,
-     "acciones": 532.1,
+     "acciones": 594.9,
      "antesImp": -2654,
      "impuesto": -291,
      "neto": -2384,
@@ -32966,7 +32965,7 @@
      "tasa": 0.198,
      "minoritarios": 0,
      "preferidos": 0,
-     "acciones": 531.8,
+     "acciones": 594.6,
      "antesImp": 93,
      "impuesto": 17,
      "neto": 60,
@@ -32979,7 +32978,7 @@
      "tasa": 0.212,
      "minoritarios": 0,
      "preferidos": 0,
-     "acciones": 529.5,
+     "acciones": 592,
      "antesImp": -26,
      "impuesto": -15,
      "neto": -12,
@@ -32992,7 +32991,7 @@
      "tasa": 0.235,
      "minoritarios": 0,
      "preferidos": 0,
-     "acciones": 529.6,
+     "acciones": 592.1,
      "antesImp": -1194,
      "impuesto": -97,
      "neto": -1126,
