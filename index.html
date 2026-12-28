@@ -1865,6 +1865,11 @@ const CAL_EVENTS = [].concat(
   calBatch(calYr(2027,['01-27','03-17','04-28','06-09','07-28','09-15','10-27','12-08']), 'fed', 'Decisión Fed (FOMC)'),
   calBatch(calYr(2027,['02-17','04-07','05-19','06-30','08-18','10-06','11-17','12-29']), 'fed', 'Minutas Fed (FOMC)'),
   calBatch(calYr(2027,['01-27','03-17','04-28','06-16','08-04','09-22','10-27','12-08']), 'selic', 'Decisión Selic (COPOM)'),
+  // licitaciones del Tesoro: cronograma de Finanzas del 1º semestre
+  calBatch(calYr(2027,['01-11','01-25','02-10','02-22','03-08','03-22','04-12','04-26','05-04','06-07','06-24']), 'tesoro', 'Llamado licitación Tesoro'),
+  calBatch(calYr(2027,['05-24']), 'tesoro', 'Llamado licitación Tesoro (si el 24/5 es feriado puente, pasa al 21/5)'),
+  calBatch(calYr(2027,['01-13','01-27','02-12','02-24','03-10','03-29','04-14','04-28','05-06','05-27','06-09','06-28']), 'tesoro', 'Licitación Tesoro'),
+  calBatch(calYr(2027,['01-15','01-29','02-16','02-26','03-12','03-31','04-16','04-30','05-10','05-31','06-11','06-30']), 'tesoro', 'Liquidación Tesoro'),
   calBatch(calYr(2027,['02-04','03-18','04-29','06-10','07-22','09-09','10-28','12-16']), 'bce', 'Decisión tasa BCE'),
   calBatch(calYr(2027,['01-22','03-18','04-28','06-11','07-22','09-22','10-29','12-17']), 'boj', 'Decisión tasa BoJ'),
   calBatch(calYr(2027,['01-12']), 'ipca', 'IPCA (Brasil)'),
@@ -1958,7 +1963,7 @@ CAL_EVENTS.forEach(e => { if (e.c === 'fed' && e.t === 'Decisión Fed (FOMC)' &&
 
 // Calendarios que todavía no se publicaron (actualizar cuando salgan)
 const CAL_PENDIENTE = {
-  2027: 'Sin fecha oficial todavía: INDEC (IPC, EMAE, pobreza, comercio, PIB, empleo), BCRA (REM), Finanzas (licitaciones), IDECBA (IPC CABA), IBGE (IPCA desde feb e IPCA-15), feriados turísticos y si hay PASO en 2027.'
+  2027: 'Sin fecha oficial todavía: INDEC (IPC, EMAE, pobreza, comercio, PIB, empleo), BCRA (REM), Finanzas (licitaciones desde julio), IDECBA (IPC CABA), IBGE (IPCA desde feb e IPCA-15), feriados turísticos y si hay PASO en 2027.'
 };
 function calPad(n){ return (n<10?'0':'')+n; }
 
