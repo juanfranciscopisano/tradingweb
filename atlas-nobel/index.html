@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Atlas Nobel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Los 101 premios Nobel de Economía y los economistas que discutieron con ellos, en un mapa 3D, con 279 trabajos resumidos a fondo y gráficos que se mueven.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Atlas Nobel"><meta property="og:locale" content="es_AR"><meta property="og:title" content="Atlas Nobel"><meta property="og:description" content="Los 101 premios Nobel de Economía y los economistas que discutieron con ellos, en un mapa 3D, con 279 trabajos resumidos a fondo y gráficos que se mueven."><meta property="og:url" content="https://juanfranciscopisano.github.io/tradingweb/atlas-nobel/"><meta property="og:image" content="https://juanfranciscopisano.github.io/tradingweb/atlas-nobel/img/portada.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="author" content="Juan Francisco Pisano"><link rel="canonical" href="https://juanfranciscopisano.github.io/tradingweb/atlas-nobel/"><meta name="robots" content="noindex">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="e/estilos.b84c7c829a.css">
+<link rel="preload" href="d/base.9439cc12d1.json" as="fetch" crossorigin>
+<link rel="preload" href="e/three.4128237011.js" as="script">
+<link rel="preload" href="e/atlas.e0dfa1ac11.js" as="script">
+<style>#entrada{position:fixed;inset:0;z-index:99;display:grid;place-content:center;gap:16px;text-align:center;background:light-dark(#fff,#0b252d);color:light-dark(#0c2026,#eaf6f5);font:560 16px/1.5 "Mona Sans Variable",system-ui,sans-serif;padding:24px}#entrada b{font-size:30px;font-weight:700}#entrada i{display:block;height:4px;width:min(260px,70vw);margin:auto;border-radius:4px;background:light-dark(#d5e2e3,#23464f);overflow:hidden}#entrada i::after{content:"";display:block;height:100%;width:var(--v,4%);background:light-dark(#00677a,#7fdbe6);transition:width .2s}</style>
+</head>
+<body>
+<header id="cab">
+  <h1>Atlas Nobel</h1>
+  <nav id="nav" aria-label="Vistas"></nav>
+  <div class="herr"><span id="sin"></span><button data-acc="filtrar" class="fil" aria-expanded="false">Filtrar</button><button data-acc="buscar" class="bus">Buscar autor, obra o idea <kbd>/</kbd></button><button data-acc="preguntas">Preguntas</button><button data-acc="tema" aria-label="Cambiar entre tema claro y oscuro"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button></div>
+</header>
+<div id="filtros" role="search" aria-label="Filtros"></div>
+<main>
+  <div id="vista"></div>
+  <aside id="panel" aria-label="Ficha">
+    <div id="asa" role="separator" aria-orientation="vertical" aria-label="Ancho de la ficha" tabindex="0" title="Arrastrá para cambiar el ancho"></div>
+    <div class="pcab"><button id="atras" data-acc="atras" aria-label="Volver a la ficha anterior">←</button><button id="adelante" data-acc="adelante" aria-label="Ir a la ficha siguiente">→</button><button data-acc="ampliar" id="ampliar" class="x">Ampliar</button><button data-acc="cerrar">Cerrar</button></div>
+    <div class="cuerpo"></div>
+  </aside>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<dialog id="buscador" aria-label="Buscar"><input id="q" type="search" placeholder="Autor, obra, concepto, escuela o una pregunta" autocomplete="off" aria-label="Buscar en el atlas"><div id="res"></div></dialog>
+<div id="entrada"><b>Atlas Nobel</b><i></i><span>Cargando el mapa</span><noscript>El atlas necesita JavaScript. Los textos se pueden leer igual en <a href="p/">la lista de papers</a>.</noscript></div>
+<script>
+(() => {
+  const caja = document.getElementById('entrada'), barra = caja.querySelector('i'), total = 4390152;
+  const trae = async (u, ve) => { const r = await fetch(u); if (!r.ok) throw new Error(u); if (!ve || !r.body) return r.json(); const l = r.body.getReader(), xs = []; let n = 0; for (;;) { const { done, value } = await l.read(); if (done) break; xs.push(value); n += value.length; barra.style.setProperty('--v', Math.min(96, 4 + 92 * n / total) + '%'); } return JSON.parse(await new Blob(xs).text()); };
+  const guion = u => new Promise((si, no) => { const s = document.createElement('script'); s.src = u; s.onload = si; s.onerror = () => no(new Error(u)); document.head.append(s); });
+  Promise.all([trae('d/base.9439cc12d1.json', true), guion('e/three.4128237011.js')]).then(([datos]) => {
+    globalThis.ATLAS = { datos, cuerpos: trae('d/textos.6bbc87d666.json') };
+    return guion('e/atlas.e0dfa1ac11.js');
+  }).then(() => caja.remove(), () => { caja.querySelector('span').textContent = 'No se pudo cargar. Fijate la conexión y volvé a probar.'; });
+})();
+</script>
+</body>
+</html>

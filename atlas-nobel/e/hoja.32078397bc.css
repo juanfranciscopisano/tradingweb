@@ -1,0 +1,9 @@
+/* Páginas quietas: una hoja para leer, sin la aplicación alrededor. */
+html,body.hoja{height:auto}body.hoja{display:block;overflow:auto;font-size:17px;line-height:1.62}
+.hoja>nav{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding:16px 22px;font-weight:560}.hoja>nav a{color:var(--ink2);text-decoration:none}.hoja>nav a:first-child{color:var(--ink);font-weight:700;font-size:19px}.hoja>nav a:hover{text-decoration:underline}.hoja>nav .ir{margin-left:auto;background:var(--ink);color:var(--bg);border-radius:10px;padding:7px 14px}
+.hoja main.ptexto{display:block;max-width:720px;margin:0 auto;padding:20px 22px 40px}.hoja main.ptexto>*{max-width:none}
+.hoja h1{font-size:clamp(28px,5vw,40px);line-height:1.1;margin:14px 0 10px;padding:0}.hoja h2{font-size:25px;line-height:1.18;margin:44px 0 10px}.hoja h3{font-size:19px;margin:28px 0 6px}
+.hoja .sub{color:var(--ink2);margin:0 0 26px}.hoja main a{color:var(--azul)}.hoja .graf{margin:26px 0}.hoja .graf svg{width:100%;height:auto;display:block}.hoja .graf h3{margin-top:0}.hoja .ptabla{overflow-x:auto}
+.hoja .lista{list-style:none;padding:0}.hoja .lista li{padding:9px 0;border-bottom:1px solid var(--line)}.hoja .lista a{font-weight:560;text-decoration:none}.hoja .lista a:hover{text-decoration:underline}.hoja .lista small{color:var(--ink2);white-space:nowrap}
+.hoja section.nota{margin-top:36px;color:var(--ink2);font-size:15px}.hoja>footer{border-top:1px solid var(--line);color:var(--ink2);font-size:14.5px}.hoja>footer p{max-width:720px;margin:0 auto;padding:20px 22px 40px}
+@media print{.hoja>nav{display:none}}
